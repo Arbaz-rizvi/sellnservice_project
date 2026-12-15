@@ -1,0 +1,162 @@
+@use "../../styles/responsive.scss";
+
+.custom-dialog {
+  min-width: 900px !important;
+  max-width: 90% !important;
+  height: 500px !important;
+  max-height: 95%;
+  background-image: url("/images/sns-security-image.webp");
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+
+  // background-color: red;
+  @include responsive.md {
+    min-width: 100px !important;
+    max-width: 90% !important;
+    background-image: none;
+    height: 460px !important;
+    max-height: 85% !important;
+    margin-top: -70px !important;
+    border-radius: 15px !important;
+    border: 6px solid var(--primary-color-gr);
+  }
+//   .cancel-header-button{
+//     width: 100px;
+//     height: 40px;
+//     background-color: red;
+// }
+
+  .login-title-container {
+    position: absolute;
+    margin-top: 50px;
+    // margin-left: 40px;
+    margin-left: 60px;
+    display: flex;
+
+    @include responsive.md {
+        width: 92% !important;
+      margin-top: 8px !important;
+      margin-left: 37px !important;
+      margin-bottom: 20px !important;
+    }
+
+    .sign-up-container {
+      width: 120px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      :hover {
+        cursor: pointer;
+      }
+    }
+
+    .delete-close-btn {
+      background-color: rgb(0, 0, 0);
+      border-radius: 30px;
+      font-size: 12px;
+      width: 100px;
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+     
+
+      span {
+        color: white;
+      }
+    }
+
+    .selected-contianer {
+      border-bottom: 1.5px solid var(--primary-color-gr);
+
+      span {
+        font-size: 16px;
+        font-weight: 500;
+        color: var(--primary-color-gr);
+      }
+    }
+
+    .otp-container {
+      width: 140px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      :hover {
+        cursor: pointer;
+      }
+    }
+    .cancel-button {
+        display: none;
+      
+        @include responsive.md {
+          position: absolute !important;
+          right: 10px; 
+          width: 26px;
+          height: 26px;
+          // background-color: rgb(255, 0, 0);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          font-size: 15px;
+          margin-right: 2dvh;
+          color: rgb(255, 255, 255);
+          font-weight: 1000;
+          margin-top: -20px;
+          border-radius: 5px;
+          background-color: rgb(198, 3, 3);
+        }
+      }
+      
+  }
+
+  .dialog-body-container {
+    width: 100%;
+    height: 380px;
+    display: flex;
+    margin-bottom: -25px;
+    @include responsive.md {
+      height: 270px !important;
+    }
+
+    .login-container {
+      width: 35%;
+      height: 100%;
+      display: flex;
+      align-items: start;
+      justify-content: start;
+      margin-left: 50px;
+      @include responsive.md {
+        width: 100%;
+        margin-left: 0px;
+      }
+    }
+  }
+
+  .footer-containe {
+    .close-btn {
+      background-color: rgb(0, 0, 0);
+      border-radius: 30px;
+      font-size: 12px;
+      width: 100px;
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      @include responsive.md {
+        display: none;
+      }
+
+      span {
+        color: white;
+      }
+    }
+  }
+}

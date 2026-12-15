@@ -1,0 +1,127 @@
+@use "../../styles/responsive.scss";
+
+.series-container-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: none;
+
+  @media (min-width: 720px) and (max-width: 1280px) {
+    display: block !important;
+    width: 80%;
+    margin: auto !important;
+  }
+
+  @include responsive.md {
+    width: 95%;
+    margin: auto;
+    justify-content: center;
+    align-items: start;
+    display: flex;
+    flex-direction: column;
+    padding-top: 7px;
+  }
+
+  p {
+    padding-left: 5px;
+  }
+
+  .series-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 20px;
+    justify-content: space-around;
+
+    @media (min-width: 720px) and (max-width: 1280px) {
+      margin-bottom: 5px !important;
+      flex-wrap: nowrap !important;
+      margin: 7px 0px 0px 0px !important;
+      padding: 0px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      white-space: nowrap;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    @include responsive.md {
+      margin-bottom: 5px !important;
+      flex-wrap: nowrap !important;
+      margin: 7px 0px 0px 0px !important;
+      padding: 0px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      white-space: nowrap;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    .series-title {
+      margin: 0px;
+      padding: 0px;
+
+      @include responsive.md {
+        font-size: 10px;
+      }
+    }
+
+    .series {
+      margin: 8px;
+      height: 3rem;
+      background-color: white;
+      cursor: pointer;
+      display: block;
+      padding: 14px;
+      border: 0.5px solid;
+      border-color: #cdc5c5;
+      border-radius: 20px;
+
+      &.active {
+        background: var(--sec-color);
+        color: #fff;
+
+        .series-title {
+          color: #fff;
+        }
+      }
+
+      @include responsive.md {
+        width: 100px !important;
+        height: auto !important;
+        padding: 6.3px 13px !important;
+        margin: 3px !important;
+        border-radius: 20px;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 0px !important;
+      }
+
+      h6 {
+        font-weight: 400;
+        color: #a1a1a1;
+        text-align: center;
+      }
+    }
+
+    :hover {
+      border-color: #394b38;
+      color: #394b38;
+      // background-color: #0095AC;
+
+      h6 {
+        color: #394b38;
+      }
+    }
+  }
+}

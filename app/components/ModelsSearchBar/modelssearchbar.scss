@@ -1,0 +1,175 @@
+@use "../../styles/responsive.scss";
+
+.models-searchbar-container {
+  display: flex;
+  justify-content: center;
+
+  @include responsive.md {
+    align-items: center;
+    display: none;
+  }
+
+
+  @media (max-width: 1024px) {
+   display: none;
+  }
+
+  .inner-searchbar-container {
+    // max-width: 1400px;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    // padding: 0 40px;
+    display: flex;
+    // border-bottom: 1px solid rgb(197, 197, 197);
+
+    @include responsive.md {
+      width: 90%;
+      flex-direction: column !important;
+      align-items: flex-start;
+      padding: 0; // ✅ remove completely
+      margin-bottom: 0; // ✅ optional
+
+      // padding-bottom: 25px !important;
+    }
+    @include responsive.lg {
+      width: 100% !important;
+      display: flex;
+      flex-direction: column !important;
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 30px !important;
+      // height: 185px;
+    }
+
+    .choose-your-models {
+      width: 50%;
+      height: 100%;
+      font-size: 35px;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+
+      @include responsive.md {
+        // justify-content: center;
+        // text-align: center;
+        width: 100%;
+        // margin-top: 10px !important;
+      }
+      @include responsive.lg {
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+        // margin-top: 10px !important;
+      }
+
+      .search-heading {
+        color: #0f4c5c;
+        margin: 0 0 12px;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.2;
+        @include responsive.md {
+          margin: 15px 0 15px 0 !important;
+        }
+      }
+    }
+
+    .search-your-models {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      justify-content: end;
+      align-items: center;
+
+      @include responsive.md {
+        width: 100%;
+        justify-content: center;
+        align-items: first baseline;
+      }
+
+      .device-searchbar-container {
+        display: flex;
+        justify-content: end;
+        width: 100%;
+
+        @include responsive.md{
+          justify-content: center;
+        }
+
+        .device-searchbar {
+          width: 320px;
+          height: 45px;
+          font-size: 18px;
+          border-radius: 40px 0px 0px 40px;
+          padding: 6px 6px 6px 25px;
+          border-color: unset;
+          box-shadow: -2px 1px 6px rgba(0, 0, 0, 0.1);
+          background-color: white;
+
+          @include responsive.md {
+            transition:
+              border-color 0.2s ease,
+              box-shadow 0.2s ease;
+            color: #334155;
+          }
+        }
+
+        .searchbar::placeholder {
+          color: var(--primary-color-gr);
+          opacity: 1;
+          margin-left: 80px;
+        }
+
+        .search-icon {
+          width: 50px;
+          height: 45px;
+          background-color: #0f4c5c;
+          border-radius: 0px 40px 40px 0px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          box-shadow: 3px 1px 6px rgba(0, 0, 0, 0.1);
+
+          .icon-design {
+            color: white;
+            width: 23px;
+            height: 23px;
+          }
+        }
+      }
+      .search-results-container {
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        width: 26%;
+        overflow-y: scroll;
+        background-color: white;
+        height: 200px;
+        top: 300px !important;
+        border-radius: 10px;
+        right: 190px !important;
+        box-shadow: 3px 4px 7px #dddddd;
+        z-index: 999 !important;
+
+        @include responsive.md {
+          top: 330px !important;
+          width: 78% !important;
+          right: 45px !important;
+        }
+
+        ul {
+          margin-bottom: -500px !important;
+          display: flex;
+          flex-direction: column;
+          background-color: rgb(255, 255, 255);
+          li {
+            padding: 10px 15px;
+            min-width: 400px !important;
+            text-align: left;
+          }
+        }
+      }
+    }
+  }
+}

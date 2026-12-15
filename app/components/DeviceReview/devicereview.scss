@@ -1,0 +1,164 @@
+@use "../../styles/responsive.scss";
+
+.device-review-container {
+  width: 100%;
+
+  .device-review-header {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+    @include responsive.md {
+      padding: 20px 20px 0 0;
+      height: 80px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 550;
+      padding: 0px;
+      margin: 0px;
+
+       @include responsive.md {
+       font-size: 16px;
+    }
+
+    }
+
+    p {
+      color: rgb(157, 157, 157);
+      font-size: 14px;
+
+       @include responsive.md {
+      font-size: 12px;
+    }
+    }
+  }
+
+  .device-review-body {
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+
+    @include responsive.lg {
+      padding: 0px;
+    }
+
+    .ass-review {
+      font-size: 15px !important;
+      font-weight: 550;
+      letter-spacing: 0.5;
+
+      .icon {
+        margin-right: 10px;
+      }
+    }
+
+    .device-defects {
+      width: 100%;
+      margin-top: 10px;
+      border: 1px solid rgb(204, 204, 204);
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      gap: 15px;
+      padding-left: 20px;
+
+      @include responsive.md {
+        height: auto;
+      }
+
+      .inspection-device-image {
+        width: 80px;
+        height: 80px;
+        background-color: rgb(229, 229, 229);
+        border-radius: 10px;
+      }
+
+      .defect-info {
+        width: 90%;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+        gap: 10px;
+
+        .icon {
+          font-size: 9px;
+          color: green;
+          margin-right: 5px;
+        }
+
+        p {
+          font-size: 13px;
+          font-weight: 550;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+
+        .defects-wrapper {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: flex-start;
+          gap: 10px;
+
+          .defects-row {
+            display: flex;
+            gap: 10px;
+
+            @include responsive.md {
+              flex-direction: column;
+            }
+
+            .defects {
+              display: flex;
+              background-color: rgb(245, 245, 245);
+              padding: 3px 10px;
+              border-radius: 5px;
+              justify-content: center;
+              align-items: center;
+              border: 1px solid rgb(234, 234, 234);
+              // &:first-child {
+              //   margin-left: 15px;
+              // }
+
+              @include responsive.md {
+                padding: 5px;
+              }
+
+              .icon {
+                margin-right: 5px;
+                color: red;
+                font-size: 14px;
+              }
+
+              span {
+                font-size: 10px;
+                font-weight: 550;
+                letter-spacing: 0.5;
+                color: rgb(115, 115, 115);
+              }
+            }
+
+            li {
+              font-size: 12px;
+              font-weight: 550;
+              letter-spacing: .5px;
+              color: #737373;
+            }
+          }
+        }
+
+        @include responsive.md {
+          height: auto;
+        }
+      }
+    }
+  }
+}

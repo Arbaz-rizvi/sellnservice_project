@@ -1,0 +1,66 @@
+@use "../../styles/responsive.scss";
+.repair-seo-container {
+  width: 100%;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .inner-repair-seo-container {
+    width: 70%;
+    h2 {
+      font-size: 22px;
+      font-weight: bold;
+      color: #707070;
+      margin-top: 18px;
+    }
+    p {
+      margin-top: 10px;
+      color: #707070;
+      font-size: 13px;
+       .repair-seo-link{
+            color: rgba(0, 0, 255, 0.576);
+            font-weight: 600;
+          }
+    }
+    ul {
+      list-style: none; 
+      padding: 0;
+      margin: 0;
+
+      li {
+        font-size: 13px;
+        font-weight: 500;
+        padding: 8px 0px;
+        border-radius: 6px;
+
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 18px;
+        font-weight: 600;
+        color: #707070;
+        
+        &::before {
+          content: "✔";
+          color: #394b38;
+          font-weight: bold;
+        }
+      }
+      span {
+          display: block;
+          font-size: 13px;
+          font-weight: 400;
+          line-height: 1.5;
+          margin-left: 23px;
+          color: #707070;
+          .repair-seo-link{
+            color: rgba(0, 0, 255, 0.576);
+            font-weight: 600;
+          }
+          @include responsive.md{
+            margin-left: 0px;
+          }
+        }
+    }
+  }
+}

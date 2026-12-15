@@ -1,0 +1,14 @@
+@use "../../styles/responsive.scss";
+
+.banner-wrapper {
+  position: relative;
+  height: 550px;
+    // margin-top: 15px;
+  @include responsive.md {
+    height: 135px !important;
+    margin-top: 20px !important;
+  }
+  @include responsive.lg {
+    height: 370px;
+  }
+}

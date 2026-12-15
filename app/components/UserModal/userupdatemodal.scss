@@ -1,0 +1,119 @@
+@use "../../styles/responsive.scss";
+
+.user-update-custom-dialog {
+    // min-width: 700px !important;
+    max-width: 90% !important;
+    // height: 340px !important;
+    // max-height: 95%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    border: 8px solid #0F4C5C;
+
+    // padding: 20px;
+    @include responsive.md {
+        min-width: 90% !important;
+        // height:800px !important;
+        max-height: auto !important;
+        padding: 10px;
+
+    }
+
+    span {
+        padding-bottom: 10px;
+        color: black;
+        font-weight: 500;
+    }
+
+    .title-container {
+        width: 100%;
+        padding-bottom: 10px;
+
+        span {
+            font-size: 24px;
+            font-weight: 600;
+        }
+    }
+
+    .update-body-container {
+        width: 100%;
+        display: flex;
+        margin-bottom: -10px;
+        flex-direction: column;
+        // border-top: 1px solid gainsboro;
+        // border-bottom: 1px solid gainsboro;
+       
+
+        .name-container {
+            width: 100%;
+            padding: 5px 10px;
+            display: flex;
+            flex-direction: column;
+            @include responsive.md {
+             
+                padding: 5px 0px;
+            }
+
+            input {
+                // height: 40px;
+                padding: 10px;
+                padding-left: 10px;
+                border-radius: 5px;
+                border: 1px solid rgb(218, 218, 218);
+
+            }
+
+            button {
+                background-color: var(--sec-color);
+                font-weight: 600;
+                color: white;
+                width: 80px;
+                padding:10px;
+                border-radius: 10px;
+                @include responsive.md {
+                    width: 100% !important;
+                    margin-top: 7px !important;
+                }
+            }
+
+            span {
+                font-size: 20px;
+                font-weight: 500;
+            }
+        }
+
+        @include responsive.md {
+            width: 100%;
+            // height: 100px !important;
+        }
+    }
+
+}
+
+.footer-containe {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    gap: 70%;
+    margin-top: -10px;
+
+    @include responsive.md {
+        gap: 10%;
+        justify-content: center;
+    }
+
+    .close-btn {
+        // background-color: var(--sec-color);
+        border: 1px solid var(--sec-color);
+        font-weight: 700;
+        @include responsive.md {
+            width: 100% !important;
+        }
+
+        span {
+            color: var(--sec-color);
+            font-weight: 600;
+        }
+
+    }
+}

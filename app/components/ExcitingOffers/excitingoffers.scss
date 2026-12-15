@@ -1,0 +1,94 @@
+@use "../../styles/responsive.scss";
+
+.excitingoffer-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  // padding: 60px 0;
+  background-color: #f8fafc;
+
+  @include responsive.md {
+    padding: 0px;
+  }
+
+  @include responsive.sm {
+    padding: 0px;
+  }
+  
+  .offer-title {
+    // margin-bottom: 40px;
+
+    @include responsive.sm {
+      // margin-bottom: 24px;
+    }
+    
+    .offer-heading {
+      font-size: 30px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 8px;
+
+      @include responsive.md {
+        font-size: 20px;
+        margin-bottom: 0px;
+      }
+
+      @include responsive.sm {
+        font-size: 20px;
+        margin-bottom: 0px;
+      }
+    }
+    
+    .subheading {
+      font-size: 16px;
+      color: #64748b;
+
+      @include responsive.md {
+        font-size: 14px;
+        padding: 0 10px;
+      }
+    }
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    padding: 18px 18px;
+    border-radius: 8px;
+    color: #0f172a;
+    margin-top: -23px !important;
+    
+    @include responsive.md {
+      margin-left: -10px !important;
+      margin-right: -10px !important;
+      padding: 0px 18px !important;
+      height: 40px !important;
+      border-radius: 0px;
+    }
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 22px !important;
+    position: relative !important;
+    @include responsive.md {
+      font-size: 18px !important;
+    }
+  }
+}
+
+// Pagination dots
+.swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: #cbd5e1;
+  opacity: 1;
+  
+  &-active {
+    background: #0f172a;
+    width: 24px;
+    border-radius: 4px;
+  }
+}

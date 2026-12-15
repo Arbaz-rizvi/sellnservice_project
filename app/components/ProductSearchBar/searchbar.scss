@@ -1,0 +1,148 @@
+@use "../../styles/responsive.scss";
+
+.searchbar-container {
+  width: 34%;
+  margin-left: 32%;
+  margin-right: 32%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  z-index: 1000 !important;
+  margin-top: -130px;
+  margin-bottom: 70px;
+  @include responsive.md {
+    width: 100% !important;
+    margin-bottom: 58px;
+    margin-top: 4% !important;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+  }
+  @include responsive.lg{
+    width: 34%;
+    margin-left: 32%;
+    margin-right: 32%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    margin-top: -80px;
+    margin-bottom: 55px;
+    z-index: 1000 !important;
+  }
+  // @include responsive.lg{
+  //   width: 450px !important;
+  //   margin-left: 23% !important;
+  // }
+  .search-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    // background-color: red;
+    z-index: 9999 !important;
+    @include responsive.md {
+      justify-content: center;
+    }
+    .searchbar {
+      width: 85%;
+      border-radius: 40px 0px 0px 40px;
+      padding: 10px 10px 10px 30px;
+      border-color: unset;
+      box-shadow: 0px 3px 6px #e1e1e1;
+      // background-color: green;
+
+      @include responsive.md {
+        width: 73% !important;
+        box-shadow: 0px 3px 6px #e1e1e1;
+        padding: 10px 10px 10px 30px;
+      }
+      &:focus {
+        outline: none;
+        // border: 2px solid var(--primary-color) ;
+      }
+    }
+    .searchbar::placeholder {
+      color: var(--primary-color-gr);
+      opacity: 1;
+      // margin-left: 80px;
+      @include responsive.md {
+        font-size: 13px;
+      }
+    }
+    .search-icon {
+      width: 15%;
+      // height: 100%;
+      background-color: var(--primary-color-gr);
+      border-radius: 0px 40px 40px 0px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      @include responsive.md {
+        width: 14% !important;
+        padding: 12px !important;
+        box-shadow: 2px 3px 6px #e1e1e1;
+      }
+      .icon-design {
+        color: white;
+        width: 23px;
+        // height: 23px;
+        @include responsive.md {
+          width: 20px !important;
+          height: 20px !important;
+        }
+      }
+    }
+  }
+  .search-results-container {
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    width: 85%;
+    overflow-y: scroll;
+    height: 200px;
+    top: 50px !important;
+    border-radius: 10px;
+    @include responsive.md {
+    right: 35px;
+    }
+
+    ul {
+      margin-bottom: -500px !important;
+      display: flex;
+      flex-direction: column;
+      background-color: rgb(255, 255, 255);
+
+      li {
+        padding: 10px 15px;
+        // min-width: 420px !important;
+        // width: 100%;
+        // margin: 4px;
+        // margin-left: 6px;
+        text-align: left;
+      }
+    }
+    .btn {
+      margin-top: 6px;
+      margin-left: 6px;
+      margin-right: 6px;
+      text-align: left;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .selected {
+      background-color: #f1f1f1;
+      border-radius: 6px;
+      position: relative;
+      // margin: 4px;
+      width: 95%;
+      margin-top: 6px;
+      margin-left: 6px;
+      margin-right: 6px;
+      // transform: scale(1.01);
+      // transition: all 0.2s ease-in-out;
+    }
+  }
+}

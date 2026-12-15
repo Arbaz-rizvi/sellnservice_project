@@ -1,0 +1,797 @@
+// @use "../../styles/responsive.scss";
+
+// // ============================================
+// // ANIMATION KEYFRAMES
+// // ============================================
+// @keyframes fadeInUp {
+//   from {
+//     opacity: 0;
+//     transform: translateY(30px);
+//   }
+
+//   to {
+//     opacity: 1;
+//     transform: translateY(0);
+//   }
+// }
+
+// @keyframes float {
+
+//   0%,
+//   100% {
+//     transform: translateY(0) scale(1);
+//   }
+
+//   50% {
+//     transform: translateY(-20px) scale(1.05);
+//   }
+// }
+
+// @keyframes shimmer {
+//   0% {
+//     transform: translateX(-100%) rotate(45deg);
+//   }
+
+//   100% {
+//     transform: translateX(200%) rotate(45deg);
+//   }
+// }
+
+// .recent-valuation-container {
+//   width: 80%;
+//   margin: auto;
+//   border-radius: 24px;
+//   min-height: 340px;
+//   background: linear-gradient(135deg, #002f3d 0%, #003345 50%, #004855 100%);
+//   margin-top: 40px;
+//   display: flex;
+//   padding: 50px 40px;
+//   justify-content: center;
+//   flex-direction: column;
+//   position: relative;
+//   overflow: hidden;
+
+//   &.animate-in {
+//     .text-header-container {
+//       animation: fadeInUp 0.6s ease-out 0.1s both;
+//     }
+
+//     .valuation-card {
+//       opacity: 1;
+//       transform: translateY(0);
+//     }
+//   }
+
+//   @media (min-width: 720px) and ((max-width: 1180px)) {
+//     width: 80%;
+//     margin-top: 10px;
+//     padding: 30px ;
+//     min-height: auto;
+//   }
+
+//   @include responsive.md {
+//     width: 90%;
+//     margin-top: 10px;
+//     padding: 30px 10px;
+//     min-height: auto;
+//   }
+
+//   .text-header-container {
+//     width: 100%;
+//     display: flex;
+//     flex-direction: column;
+//     justify-content: start;
+//     margin-bottom: 30px;
+//     position: relative;
+//     z-index: 2;
+
+//     @include responsive.md {
+//       margin-bottom: 20px;
+//       flex-direction: column;
+//       align-items: flex-start;
+//     }
+
+//     span {
+//       color: rgba(255, 255, 255, 0.7);
+//       font-size: 15px;
+//     }
+//   }
+
+//   h2 {
+//     color: white;
+//     font-size: 28px;
+//     font-weight: 700;
+//     margin: 0;
+
+//     @include responsive.md {
+//       font-size: 24px;
+//     }
+//   }
+// }
+
+// .valuation-card-container {
+//   width: 100%;
+//   display: flex;
+//   gap: 20px;
+//   position: relative;
+//   z-index: 2;
+
+//   @media (min-width: 720px) and ((max-width: 1180px)) {
+//     overflow-x: auto !important;
+//     flex-wrap: nowrap !important;
+//     padding-bottom: 10px !important;
+
+//     &::-webkit-scrollbar {
+//       display: none !important;
+//     }
+//   }
+
+//   @include responsive.md {
+//     overflow-x: auto;
+//     flex-wrap: nowrap;
+//     padding-bottom: 10px;
+
+//     &::-webkit-scrollbar {
+//       display: none;
+//     }
+//   }
+
+//   @include responsive.sm {}
+
+//   .valuation-card {
+//     width: 25%;
+//     min-height: 120px;
+//     border-radius: 20px;
+//     display: flex;
+//     align-items: center;
+//     padding: 16px;
+//     background: rgba(255, 255, 255, 0.08);
+//     backdrop-filter: blur(20px);
+//     -webkit-backdrop-filter: blur(20px);
+//     border: 1px solid rgba(255, 255, 255, 0.15);
+//     box-shadow:
+//       inset 0 0 20px rgba(255, 255, 255, 0.05),
+//       0 10px 30px rgba(0, 0, 0, 0.3);
+//     transform-style: preserve-3d;
+//     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+//     position: relative;
+//     overflow: hidden;
+//     gap: 12px;
+
+//     &:hover {
+//       transform: perspective(1000px) rotateY(-3deg) rotateX(2deg) translateY(-8px) translateZ(20px);
+//       background: rgba(255, 255, 255, 0.12);
+//       border-color: rgba(255, 255, 255, 0.25);
+//       box-shadow:
+//         inset 0 0 30px rgba(255, 255, 255, 0.1),
+//         0 20px 40px rgba(0, 0, 0, 0.4);
+
+//       .card-shine {
+//         opacity: 1;
+//       }
+
+//       .phone-image {
+//         transform: scale(1.05);
+//       }
+//     }
+//      @media (min-width: 720px) and ((max-width: 1180px)) {
+//        padding: 6px;
+//       gap: 6px;
+//       width: 50%;
+//       flex-shrink: 0;
+//  }
+
+//     @include responsive.md {
+//       padding: 6px;
+//       gap: 6px;
+//       width: 80%;
+//       flex-shrink: 0;
+//     }
+
+//     .card-shine {
+//       position: absolute;
+//       top: 0;
+//       left: -100%;
+//       width: 50%;
+//       height: 100%;
+//       background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+//       transform: skewX(-20deg);
+//       opacity: 0;
+//       transition: opacity 0.3s ease;
+//       pointer-events: none;
+//     }
+//   }
+
+//   .phone-image {
+//     width: 80px;
+//     height: 80px;
+//     border-radius: 16px;
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     margin-right: 0px !important;
+//     flex-shrink: 0;
+//     transition: transform 0.3s ease;
+//     overflow: hidden;
+
+//     @include responsive.md {
+//       margin-right: 6px;
+//     }
+
+
+//     img {
+//       width: 60px;
+//       height: 60px;
+//       object-fit: contain;
+//       filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+//     }
+//   }
+
+//   .phone-details {
+//     display: flex;
+//     flex-direction: column;
+//     flex: 1;
+//     min-width: 0;
+
+//     h3 {
+//       color: white;
+//       font-size: 18px;
+//       margin: 0 0 4px 0;
+//       font-weight: 600;
+//       white-space: nowrap;
+//       overflow: hidden;
+//       text-overflow: ellipsis;
+//       text-align: left;
+
+//       @media (max-width: 1650px) {
+//         font-size: 14px;
+//         margin: 0 0 2px 0;
+//       }
+
+//       @include responsive.md {
+//         font-size: 16px;
+//         margin: 0 0 2px 0;
+//       }
+//     }
+
+//     p {
+//       color: rgba(156, 195, 213, 0.8);
+//       font-size: 13px;
+//       margin: 0 0 6px 0;
+
+//       @include responsive.md {
+//         font-size: 12px;
+//         margin: 0 0 2px 0;
+//       }
+//     }
+
+//     h4 {
+//       color: #7dff9b;
+//       font-size: 20px;
+//       margin: 0;
+//       font-weight: 700;
+//       text-shadow: 0 2px 10px rgba(125, 255, 155, 0.3);
+//       white-space: nowrap;
+
+//       @media screen and (min-width: 1440px) and (max-width: 1650px) {
+//         font-size: 14px;
+
+//       }
+
+//       @include responsive.md {
+//         font-size: 16px;
+//       }
+//     }
+//   }
+// }
+
+// // Gradient classes for phone images
+// .gradient-purple-blue {
+//   background: linear-gradient(135deg, rgba(168, 85, 247, 0.3) 0%, rgba(59, 130, 246, 0.3) 100%);
+// }
+
+// .gradient-blue-cyan {
+//   background: linear-gradient(135deg, rgba(59, 130, 246, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%);
+// }
+
+// .gradient-orange-red {
+//   background: linear-gradient(135deg, rgba(249, 115, 22, 0.3) 0%, rgba(239, 68, 68, 0.3) 100%);
+// }
+
+// .gradient-green-emerald {
+//   background: linear-gradient(135deg, rgba(34, 197, 94, 0.3) 0%, rgba(16, 185, 129, 0.3) 100%);
+// }
+
+// // Staggered animation delays
+// .valuation-card:nth-child(1) {
+//   transition-delay: 0.1s;
+// }
+
+// .valuation-card:nth-child(2) {
+//   transition-delay: 0.2s;
+// }
+
+// .valuation-card:nth-child(3) {
+//   transition-delay: 0.3s;
+// }
+
+// .valuation-card:nth-child(4) {
+//   transition-delay: 0.4s;
+// }
+
+
+
+
+
+
+@use "../../styles/responsive.scss";
+
+.recent-valuation-container {
+  width: 80%;
+  max-width: 1800px;
+  margin: 40px auto;
+  padding: 42px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #e3edfa;
+  border-radius: 28px;
+
+  background: linear-gradient(120deg,
+      #ffffff 0%,
+      #f2f8ff 48%,
+      #e4f1ff 100%);
+
+  box-sizing: border-box;
+
+  // Decorative background shapes
+  .valuation-decoration {
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 50%;
+  }
+
+  .valuation-decoration-1 {
+    width: 430px;
+    height: 430px;
+    top: -220px;
+    right: -50px;
+    background: rgba(174, 211, 255, 0.16);
+  }
+
+  .valuation-decoration-2 {
+    width: 400px;
+    height: 400px;
+    bottom: -310px;
+    left: -150px;
+    background: rgba(174, 211, 255, 0.18);
+  }
+
+  // Header
+  .valuation-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 34px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .valuation-heading {
+    min-width: 0;
+  }
+
+  // .valuation-accent {
+  //   display: block;
+  //   width: 64px;
+  //   height: 6px;
+  //   // margin-bottom: 17px;
+  //   border-radius: 20px;
+  //   background: #fde21c;
+  // }
+
+  .valuation-heading h2 {
+    margin: 0;
+    color: #14243b;
+    font-size: clamp(26px, 2.5vw, 42px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    font-size: 25px;
+    padding-top: 0px !important;
+
+    span {
+      color: #0095ac;
+    }
+  }
+
+  .valuation-heading p {
+    // margin: 8px 0 0;
+    color: #78869a;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .valuation-view-all {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    min-height: 48px;
+    padding: 0 23px;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #172b46;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+      background 0.25s ease,
+      color 0.25s ease,
+      transform 0.25s ease;
+
+    span {
+      font-size: 25px;
+      line-height: 1;
+    }
+
+    &:hover {
+      background: #164bc5;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+  }
+
+  // Product cards
+  .valuation-card-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .valuation-card {
+    --phone-tint: #edf4fc;
+    min-width: 0;
+    min-height: 130px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 8px 28px rgba(36, 76, 130, 0.045);
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      border-color 0.25s ease;
+
+    &:nth-child(4n + 1) {
+      --phone-tint: #fff0f2;
+    }
+
+    &:nth-child(4n + 2) {
+      --phone-tint: #f0f3f7;
+    }
+
+    &:nth-child(4n + 3) {
+      --phone-tint: #fff5df;
+    }
+
+    &:nth-child(4n + 4) {
+      --phone-tint: #eaf4ff;
+    }
+
+    &:hover {
+      transform: translateY(-4px);
+      border-color: #d9e7ff;
+      box-shadow: 0 14px 32px rgba(36, 76, 130, 0.1);
+
+      .phone-image img {
+        transform: scale(1.06);
+      }
+
+      .valuation-arrow {
+        background: #164bc5;
+        color: #ffffff;
+      }
+    }
+
+  }
+
+  // Product image
+  .phone-image {
+    width: clamp(76px, 8vw, 124px);
+    height: 80px;
+    flex: 0 0 clamp(76px, 8vw, 124px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    isolation: isolate;
+    border-radius: 22px;
+    background: transparent;
+    overflow: visible;
+
+    &::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 3px;
+      border-radius: 40% 40% 45% 45%;
+      background: var(--phone-tint);
+      transform: rotate(-8deg);
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 5px 7px rgba(20, 36, 59, 0.12));
+      transition: transform 0.3s ease;
+
+      @include responsive.md {
+        width: 70%;
+        height: 70%;
+      }
+    }
+  }
+
+  // Product details
+  .phone-details {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    // gap: 3px;
+
+    h5 {
+      width: 100%;
+      margin: 0;
+      overflow: hidden;
+      color: #142b49;
+      font-size: clamp(13px, 1.1vw, 19px);
+      font-weight: 750;
+      line-height: 1.4;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      font-size: 18px;
+    }
+
+    .phone-storage {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: #edf1f6;
+      color: #7b8797;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    h4 {
+      max-width: 100%;
+      margin: 4px 0 0;
+      overflow: hidden;
+      color: #0095ac;
+      font-size: clamp(16px, 1.35vw, 23px);
+      font-weight: 800;
+      line-height: 1.3;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      letter-spacing: -0.5px;
+      font-size: 18px;
+    }
+  }
+
+  // Arrow
+  .valuation-arrow {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-end;
+
+    margin-bottom: 3px;
+    border-radius: 50%;
+    background: var(--phone-tint);
+    color: #17324f;
+    font-size: 25px;
+    line-height: 1;
+
+    transition:
+      background 0.25s ease,
+      color 0.25s ease;
+  }
+
+  .valuation-empty {
+    padding: 35px 16px;
+    text-align: center;
+    color: #78869a;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+  }
+}
+
+// Tablet
+@media (min-width: 768px) and (max-width: 1200px) {
+  .recent-valuation-container {
+    width: 90%;
+    padding: 30px;
+
+    .valuation-card-container {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .valuation-card {
+      min-height: 115px;
+      padding: 14px;
+      gap: 12px;
+    }
+
+    .phone-image {
+      width: 88px;
+      height: 75px;
+      flex-basis: 88px;
+    }
+
+    .phone-details {
+      h5 {
+        font-size: 18px;
+      }
+
+      h4 {
+        font-size: 18px;
+      }
+    }
+  }
+}
+
+// Mobile
+@media (max-width: 767px) {
+  .recent-valuation-container {
+    width: 90%;
+    margin: 24px auto;
+    padding: 24px 16px;
+    border-radius: 22px;
+
+    .valuation-header {
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .valuation-accent {
+      width: 48px;
+      height: 5px;
+      margin-bottom: 12px;
+    }
+
+    .valuation-heading h2 {
+      font-size: 25px;
+      letter-spacing: -0.7px;
+    }
+
+    .valuation-heading p {
+      max-width: 260px;
+      margin-top: 7px;
+      font-size: 13px;
+    }
+
+    .valuation-view-all {
+      min-height: 38px;
+      padding: 0 12px;
+      gap: 6px;
+      font-size: 12px;
+
+      span {
+        font-size: 20px;
+      }
+    }
+
+    .valuation-card-container {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding: 2px 1px 12px;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    .valuation-card {
+      flex: 0 0 280px;
+      min-height: 115px;
+      padding: 12px;
+      gap: 12px;
+      border-radius: 22px;
+      scroll-snap-align: start;
+    }
+
+    .phone-image {
+      width: 78px;
+      height: 94px;
+      flex-basis: 78px;
+    }
+
+    .phone-details {
+      gap: 3px;
+
+      h5 {
+        font-size: 16px;
+      }
+
+      .phone-storage {
+        padding: 3px 8px;
+        font-size: 11px;
+      }
+
+      h4 {
+        margin-top: 3px;
+        font-size: 16px;
+      }
+    }
+
+    .valuation-arrow {
+      width: 34px;
+      height: 34px;
+      flex-basis: 34px;
+      font-size: 21px;
+    }
+  }
+}
+
+// Small mobile
+@media (max-width: 380px) {
+  .recent-valuation-container {
+    padding: 20px 12px;
+
+    .valuation-header {
+      flex-wrap: wrap;
+    }
+
+    .valuation-heading h2 {
+      font-size: 23px;
+    }
+
+    .valuation-card {
+      flex-basis: 260px;
+      gap: 9px;
+    }
+
+    .phone-image {
+      width: 68px;
+      height: 86px;
+      flex-basis: 68px;
+    }
+
+    .phone-details h4 {
+      font-size: 16px;
+    }
+
+    .valuation-arrow {
+      width: 30px;
+      height: 30px;
+      flex-basis: 30px;
+    }
+  }
+}

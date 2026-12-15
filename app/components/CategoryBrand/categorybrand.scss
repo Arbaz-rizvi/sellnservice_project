@@ -1,0 +1,288 @@
+@use "../../styles/responsive.scss";
+
+.select-your-device-container {
+ width: 80%;
+  margin: auto;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px 0;
+  margin-top: 20px;
+
+  &.animate-in {
+    .info-text-container {
+      animation: fadeInUp 0.6s ease-out 0.2s both;
+    }
+
+    .card-item-wrapper {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @include responsive.md {
+    padding: 0 16px 16px 16px;
+    width: 100%;
+    margin-top: 20px;
+
+  }
+
+  @include responsive.sm {
+    padding: 0 16px 16px 16px;
+    min-height: auto;
+  }
+
+  .info-text-container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+
+    @include responsive.md {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .view-all {
+      align-self: flex-end;
+    }
+
+    .left {
+      h2 {
+        color: #0f172a;
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 8px;
+        letter-spacing: -0.5px;
+
+        @include responsive.md {
+          font-size: 20px;
+          margin: 0 0 5px 0;
+        }
+
+        @include responsive.sm {
+          font-size: 20px;
+        }
+      }
+
+      span {
+        display: block;
+        color: #64748b;
+        font-size: 16px;
+        line-height: 1.35;
+        margin: 0;
+
+        @include responsive.md {
+          font-size: 11px;
+          line-height: 1.22; // tighter line spacing
+        }
+      }
+    }
+
+    .right {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      padding: 10px 16px;
+      border-radius: 12px;
+
+      @include responsive.md {
+        padding: 10px 0px 10px 16px;
+        gap: 5px;
+      }
+
+      &:hover {
+        background-color: rgba(10, 61, 61, 0.05);
+        transform: translateX(4px);
+
+        .icon-design {
+          transform: translateX(4px);
+        }
+      }
+
+      p {
+        font-size: 16px;
+        font-weight: 600;
+        color: #0a3d3d;
+        margin: 0;
+
+        @include responsive.md {
+          font-size: 14px;
+        }
+      }
+
+      .icon-design {
+        width: 18px;
+        height: 18px;
+        color: #0a3d3d;
+        transition: transform 0.3s ease;
+
+        @include responsive.md {
+          width: 14px;
+          height: 14px;
+        }
+      }
+    }
+  }
+
+.card-conntainer {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+
+    @include responsive.md {
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 0px;
+    }
+
+    .cat-card {
+      position: relative;
+      width: 200px;
+      height: 250px;
+      background: #fff;
+      border-radius: 22px;
+      padding: 1px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 3%;
+      border: 1px solid #ececec;
+      transition: all 0.35s ease;
+
+      @media screen and (min-width: 1440px) and (max-width: 1650px) {
+        width: 170px !important;
+        height: 220px !important;
+      }
+
+      @include responsive.md {
+        width: 31%;
+        height: 126px;
+        gap: 1%;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        padding: 1px;
+        background: linear-gradient(135deg, #0f4c5c, var(--sec-color), #ffffff);
+
+        -webkit-mask:
+          linear-gradient(#fff 0 0) content-box,
+          linear-gradient(#fff 0 0);
+
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+
+        opacity: 0;
+        transition: opacity 0.35s ease;
+      }
+
+      //   &:hover {
+      //     transform: translateY(-3px);
+      //     box-shadow:
+      //         0 6px 18px rgba(0, 0, 0, 0.06),
+      //         0 2px 6px rgba(0, 149, 172, 0.08);
+      //   }
+
+      &:hover {
+        border-color: #b8eef5;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      &:hover::before {
+        opacity: 1;
+      }
+
+      .gadget-img-container {
+        position: relative;
+        width: 72%;
+        height: 52%;
+        background: #f8fafc;
+        border-radius: 16px;
+        margin-top: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        transition: all 0.25s ease;
+        border: 1px solid #f1f1f1;
+
+        @media screen and (min-width: 1440px) and (max-width: 1650px) {
+          margin-top: 5px !important;
+        }
+        @include responsive.md {
+          margin-top: 0px;
+          width: 82%;
+          height: 64%;
+        }
+      }
+
+      &:hover .gadget-img-container {
+        transform: scale(1.03);
+        background: #ffffff;
+      }
+
+      .device-bg-image {
+        object-fit: contain;
+        object-position: center;
+        padding: 18px;
+        transition: transform 0.25s ease;
+      }
+
+      &:hover .device-bg-image {
+        transform: scale(1.02);
+
+        @include responsive.md {
+          padding: 12px;
+        }
+      }
+
+      .gadget-sell-text {
+        width: 100%;
+        height: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        h3 {
+          font-size: 17px;
+          font-weight: 600;
+          color: #111827;
+
+          @include responsive.md {
+            font-size: 12px;
+            color: #777777;
+            padding-top: 10px;
+          }
+        }
+
+        p {
+          font-size: 11px;
+          color: #6b7280;
+
+          @include responsive.md {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+
+}

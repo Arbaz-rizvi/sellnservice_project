@@ -1,0 +1,85 @@
+@use "../../styles/responsive.scss";
+.repair-container {
+  width: 100%;
+  // height: 400px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include responsive.md {
+    height: auto !important;
+  }
+
+  .inner-rapair-container {
+    width: 80%;
+    height: 100%;
+    @include responsive.md {
+      width: 90% !important;
+    }
+    .repair-header-container {
+      width: 100%;
+      height: 90px;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      border-bottom: 2px solid #b5b5b5;
+      span {
+        font-size: 26px;
+        font-weight: 550;
+      }
+    }
+
+    .color-container {
+      width: 100%;
+      margin-top: 20px;
+      gap: 4%;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      @include responsive.md {
+        flex-wrap: wrap;
+        gap: 8%;
+        height: auto !important;
+      }
+
+      .color-container-blocks {
+        width: 170px;
+        height: 180px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 2px 2px 10px #b5b5b5;
+        @include responsive.md {
+          width: 45% !important;
+          margin-bottom: 30px !important;
+          height: 173px !important;
+        }
+
+        img {
+          position: relative !important;
+          width: 110px !important;
+          height: auto !important;
+          // @include responsive.md{
+          //   height: auto !important;
+          //   width: 65px !important;
+          // }
+        }
+        .model-name-container {
+          width: 90%;
+          background-color: #efefef;
+          padding: 5px 0px;
+          box-shadow: 0px 3px 7px #c7c7c796;
+          margin-top: 14px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          font-size: 17px;
+          color: var(--primary-color-gr);
+        }
+      }
+    }
+  }
+}

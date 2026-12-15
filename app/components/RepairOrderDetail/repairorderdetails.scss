@@ -1,0 +1,180 @@
+@use "../../styles/responsive.scss";
+.repair-order-details-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  // margin-top: 40px;
+  .inner-repair-order-details-container {
+    width: 80%;
+    margin-top: 20px;
+    display: flex;
+    gap: 2%;
+    margin-top: 72px;
+    padding-bottom: 30px;
+    @include responsive.md {
+      flex-direction: column !important;
+      width: 90% !important;
+    }
+    @include responsive.lg {
+      flex-direction: column !important;
+      width: 90% !important;
+    }
+
+    .repair-order-details {
+      width: 72%;
+      height: 100%;
+      border-radius: 20px;
+      box-shadow: 2px 2px 10px rgb(210, 210, 210);
+      padding-bottom: 20px;
+      @include responsive.md {
+        width: 100% !important;
+      }
+      @include responsive.lg {
+        width: 100% !important;
+      }
+      .repair-order-details-header {
+        width: 100%;
+        height: 50px;
+        background-color: var(--primary-color-gr);
+        border-radius: 20px 20px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        span {
+          color: white;
+          font-size: 23px;
+          font-weight: 500;
+        }
+      }
+      .repair-order-body {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        @include responsive.md {
+          padding: 0px 10px;
+        }
+
+        .detail-container {
+          width: 96%;
+          height: 50px;
+          border-bottom: 0.5px solid rgb(0, 0, 0);
+          display: flex;
+          justify-content: left;
+          align-items: center;
+          @include responsive.lg {
+            height: 60px !important;
+          }
+          span {
+            font-size: 16px;
+            @include responsive.md {
+              width: 120px !important;
+              font-size: 13px !important;
+            }
+          }
+          p {
+            font-size: 16px;
+            font-weight: 550;
+            margin-left: 10px;
+            @include responsive.md {
+              font-size: 13px !important;
+            }
+          }
+        }
+      }
+    }
+    .nav-repair-order-details {
+      width: 26%;
+      height: 100%;
+      border-radius: 20px;
+      box-shadow: 2px 2px 10px rgb(210, 210, 210);
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px 0px;
+      @include responsive.md {
+        width: 100% !important;
+      }
+      @include responsive.lg {
+        width: 100% !important;
+      }
+      .inner-nav-repair-order-container {
+        width: 90%;
+        height: 100%;
+        // background-color: #5e0040;
+
+        display: flex;
+        align-items: center;
+        // justify-content: center;
+        flex-direction: column;
+        .product-image-container {
+          position: relative;
+          width: 90%;
+          height: 170px;
+          box-shadow: 2px 2px 10px #d3d3d3;
+          // background-color: yellow;
+          border-radius: 20px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          @include responsive.lg {
+            width: 35% !important;
+            height: 200px !important;
+          }
+          img {
+            position: relative !important;
+            width: auto !important;
+            height: 130px !important;
+          }
+        }
+        .color-container {
+          width: 90%;
+          height: 45px;
+          background-color: var(--primary-color-gr);
+          margin-top: 15px;
+          border-radius: 10px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          span {
+            color: white;
+            font-size: 20px;
+            font-weight: 550;
+          }
+        }
+        .repair-parts-items-container {
+          width: 90%;
+          margin-top: 15px;
+          border-radius: 10px;
+          box-shadow: 2px 2px 10px #cccccc;
+          .repair-parts-header {
+            width: 100%;
+            height: 40px;
+            background-color: var(--primary-color);
+            border-radius: 10px 10px 0px 0px;
+            display: flex;
+            align-items: center;
+            padding-left: 14px;
+            span {
+              color: white;
+              font-weight: 550;
+            }
+          }
+          .repair-parts-body {
+            width: 100%;
+            padding: 10px 5px;
+            border-radius: 0px 0px 10px 10px;
+          }
+          .repair-parts-body ul {
+            list-style: disc; /* or circle/square */
+            padding-left: 1.5rem; /* ensures there's space for the bullet */
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+}

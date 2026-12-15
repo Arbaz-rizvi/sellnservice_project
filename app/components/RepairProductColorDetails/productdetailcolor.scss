@@ -1,0 +1,23 @@
+@use "../../styles/responsive.scss";
+
+.phone-image-container {
+    min-width: 40%;
+    height: 100%;
+    background-color: white;
+    border-radius: 20px 0px 0px 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      position: relative !important;
+      width: auto !important;
+      height: 70% !important;
+      margin: 30px;
+
+      @include responsive.md {
+        height: 40%;
+      }
+    }
+  }

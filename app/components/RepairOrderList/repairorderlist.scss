@@ -1,0 +1,223 @@
+@use "../../styles/responsive.scss";
+
+.repair-order-container {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+
+  @media (min-width: 720px) and (max-width: 1280px) {
+      gap: 12px !important;
+    }
+
+  .empty-repair-orders {
+    width: 100%;
+    gap: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    border-radius: 24px;
+    background: linear-gradient(180deg, #ffffff 0%, #f3fafb 100%);
+
+    border: 1px solid rgba(15, 155, 182, 0.18);
+    box-shadow:
+      0 10px 30px rgba(15, 155, 182, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    &__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+
+      padding: 12px 28px;
+
+      border-radius: 999px;
+      background: rgba(15, 76, 92, 0.08);
+
+      color: var(--sec-color);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    &__icon {
+      width: 90px;
+      height: 90px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      border-radius: 50%;
+
+      background: rgba(15, 76, 92, 0.08);
+    }
+
+    &__icon-svg {
+      font-size: 30px;
+      color: #0f4c5c;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      color: #0f4c5c;
+    }
+
+    p {
+      max-width: 550px;
+      margin: 0;
+
+      font-size: 14px;
+      line-height: 1.3;
+      color: #667085;
+    }
+
+    @media (max-width: 768px) {
+      padding: 25px 5px;
+      gap: 16px;
+
+      h3 {
+        font-size: 18px;
+      }
+
+      p {
+        font-size: 13px;
+      }
+
+      &__icon {
+        width: 70px;
+        height: 70px;
+
+        i {
+          font-size: 28px;
+        }
+      }
+
+      &__badge {
+        font-size: 15px;
+        padding: 10px 20px;
+      }
+    }
+  }
+
+  .repair-cards {
+    width: 320px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    padding: 10px 15px;
+    border-left: 4px solid #f59e0b;
+
+    @media (min-width: 720px) and (max-width: 1280px) {
+     width: 300px;
+    }
+
+    @include responsive.md {
+      width: 100%;
+    }
+
+    .repair-detail-container {
+      width: 100%;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      margin: 10px 0px 20px 0px;
+      gap: 4%;
+
+      .image-container {
+        width: 26%;
+        height: 80px;
+        background-color: #fef3c7;
+        color: #d97706;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 32px;
+      }
+
+      .detail-container {
+        width: 70%;
+        height: 80px;
+
+        span {
+          font-size: 10px;
+          background-color: #f3f4f6;
+          color: #4b5563;
+          padding: 5px 20px;
+          border-radius: 20px;
+        }
+
+        h3 {
+          font-size: 16px;
+          font-weight: 600;
+          margin: 7px 0px;
+        }
+
+        p {
+          font-size: 12px;
+          color: #9ca3af;
+        }
+      }
+    }
+
+    .repair-date-container {
+      width: 100%;
+      height: 40px;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      border-top: 1px solid rgb(224, 224, 224);
+      border-bottom: 1px solid rgb(224, 224, 224);
+
+      p {
+        font-size: 13px;
+        color: #6b7280;
+
+        .icon {
+          margin-right: 2px;
+        }
+      }
+    }
+
+    .repair-button-container {
+      width: 100%;
+      height: 40px;
+      display: flex;
+      margin-top: 15px;
+      justify-content: space-between;
+
+      a {
+        width: 48%;
+
+        button {
+          width: 100%;
+          background-color: #f3f4f6;
+          color: #374151;
+          font-size: 13px;
+          border-radius: 10px;
+          color: rgb(61, 61, 61);
+          font-weight: 600;
+          height: 40px;
+          letter-spacing: 0.5;
+
+          &:first-child {
+            background-color: #0f4c5c;
+            color: white;
+          }
+
+          @include responsive.md {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}

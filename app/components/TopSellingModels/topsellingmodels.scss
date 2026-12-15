@@ -1,0 +1,53 @@
+.top-selling-models-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .inner-top-selling-models-container{
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        .selling-container{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 38px;
+            .modles-container{
+                width: 180px;
+                height: 200px;
+                // background-color: blue;
+                box-shadow: -2px 2px 8px rgba(0, 0, 0, 0.1);
+                border-radius: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                .image-container{
+                    width: 80%;
+                    height: 78%;
+                    position: relative !important;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    img{
+                        position: relative !important;
+                        width: 90px  !important;
+                        height: 110px !important;
+
+                    }
+                }
+                .model-name-container{
+                    width: 80%;
+                    height: 22%;
+                    text-align: center;
+                    font-size: 18px;
+                    font-weight: 500;
+
+                }
+
+            }
+           
+        }
+    }
+
+}

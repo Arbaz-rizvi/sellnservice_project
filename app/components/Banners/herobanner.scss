@@ -1,0 +1,18 @@
+@use "../../styles/responsive.scss";
+
+.hero-banner {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  .hero-banner-img {
+    width: 100%;
+    // margin-top: 15px;
+    height: 100%;
+    object-fit: cover;
+  }
+    // @include responsive.md {
+    //     height: 135px !important;
+    //     margin-top: 20px !important;
+    // }   
+}

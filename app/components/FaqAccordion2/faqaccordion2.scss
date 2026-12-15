@@ -1,0 +1,93 @@
+@use "../../styles/responsive.scss";
+
+.accordian-container {
+  .accordian-blocks {
+    min-height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 0px;
+    cursor: pointer;
+    border-bottom: 1px solid #e0e0e0;
+    @include responsive.md {
+      padding: 5px 0px;
+    }
+
+    .accordian-number {
+      width: 20%;
+      height: 100%;
+      font-size: 40px;
+      font-weight: bold;
+      color: var(--primary-color-gr);
+
+      @include responsive.md {
+        font-size: 30px;
+      }
+    }
+
+    .accordian-body {
+      width: 60%;
+      height: 100%;
+      text-align: center;
+      @include responsive.md {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .accordian-header {
+       color: black;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        border: none;
+
+        span {
+          @include responsive.md {
+            margin-left: unset !important;
+          }
+        }
+        @include responsive.md {
+          font-size: 13px;
+          text-align: center;
+        }
+      }
+
+      .accordian-text {
+        margin-top: -20px;
+        @include responsive.md {
+          font-size: 12px;
+        }
+      }
+    }
+
+    .accordian-button {
+      width: 20%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+
+      @include responsive.md {
+        align-items: center !important;
+      }
+
+      .accordian-button {
+        width: 50px;
+        height: 50px;
+        background-color: var(--primary-color-gr);
+
+        font-size: 30px;
+        color: white;
+        border-radius: 100px;
+
+        @include responsive.md {
+          width: 40px !important;
+          height: 40px !important;
+          font-size: 20px;
+        }
+      }
+    }
+  }
+}

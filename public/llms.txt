@@ -1,0 +1,22 @@
+# SellNService
+
+> SellNService is India's leading instant device buyback and refurbishment platform. Users can get automated real-time price quotes, certified DoD zero-trace data wiping, and free doorstep pickup for old smartphones, tablets, laptops, and smartwatches.
+
+## Core Services & Capabilities
+- Instant valuation and cash buyback for smartphones (iPhone, Samsung, OnePlus, Xiaomi, Vivo, Oppo, Realme)
+- Tablet resale & trade-in (iPad, Galaxy Tab, OnePlus Pad, Xiaomi Pad, Realme Pad)
+- Laptop buyback (Apple MacBook)
+- Smartwatch trade-in (Apple Watch)
+- Smartphone & tablet repair services with genuine parts and doorstep convenience
+- 100% certified military-grade zero-trace data sanitization before device recycling
+
+## Key Endpoints & Product Hubs
+- [Sell Phone Hub](https://www.sellnservice.com/sell-phones): Calculate resale valuation for all smartphone brands.
+- [Sell iPhone](https://www.sellnservice.com/sell-phones/iphone): Sell Apple iPhone 11 through 16 Pro Max.
+- [Sell Samsung](https://www.sellnservice.com/sell-phones/samsung): Sell Samsung Galaxy S, Note, Z Fold/Flip, and A Series.
+- [Sell Tablets](https://www.sellnservice.com/sell-tablets): Buyback hub for iPads, Galaxy Tabs, and Android pads.
+- [Sell Laptops](https://www.sellnservice.com/sell-laptops/apple-macbook): Sell MacBook Pro & Air.
+- [Repair Services](https://www.sellnservice.com/repair-phones): Book doorstep repair for screen, battery, and camera replacements.
+
+## Optional & Comprehensive Documentation
+- [Full LLM Specification](https://www.sellnservice.com/llms-full.txt): Comprehensive database schema, brand catalogs, diagnostic rules, and API reference.

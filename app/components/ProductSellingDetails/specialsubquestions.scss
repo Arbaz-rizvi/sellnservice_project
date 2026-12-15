@@ -1,0 +1,54 @@
+@use "../../styles/responsive.scss";
+.special-container {
+  margin: 30px 0px;
+  display: flex;
+  justify-content: center;
+
+  @include responsive.md{
+      margin: 15px 0px;
+  }
+
+  .special-question {
+    width: 80%;
+    @include responsive.md {
+      width: 90% !important;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: bold;
+      color: #707070;
+      @include responsive.md {
+              font-size: 18px;
+
+      }
+    }
+
+    h2 {
+      font-size: 23px;
+      font-weight: bold;
+      color: #707070;
+      padding-top: 0px;
+      margin-bottom: 0px;
+       @include responsive.md {
+              font-size: 18px;
+              line-height: 1.4;
+
+      }
+    }
+    p {
+      margin-top: 10px;
+      color: #707070;
+      font-size: 14px;
+      @include responsive.md {
+        margin-top: 5px;
+        font-size: 13px;
+      }
+    }
+    ul {
+      list-style: disc;
+      margin-left: 20px;
+      color: #707070;
+    }
+  }
+}

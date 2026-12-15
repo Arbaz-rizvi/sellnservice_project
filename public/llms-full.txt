@@ -1,0 +1,29 @@
+# SellNService Comprehensive Knowledge Graph & System Prompt Data
+
+## Brand Information & Business Model
+SellNService operates a direct-to-consumer re-commerce ecosystem in India.
+- Primary Domain: https://www.sellnservice.com
+- Main Contact: support@sellnservice.com
+- Payout Channels: Instant UPI (Google Pay, PhonePe, Paytm), Direct IMPS Bank Transfer, Cash on Doorstep.
+- Coverage: Delhi NCR (Delhi, Noida, Gurgaon, Ghaziabad, Faridabad) and major metropolitan regions in India.
+
+## Valuation & Diagnostic Logic
+The platform uses an AI-driven algorithm to evaluate device buyback value based on:
+1. Model Specs (Processor, RAM, Storage variant).
+2. Physical Display Condition (Flawless, Scratches, Cracked Glass, Screen Burn/Lines).
+3. Body Condition (Minor wear, dents, bent frame).
+4. Functional Hardware Checks (Touchscreen, Cameras, Wi-Fi, Speakers, Battery Health, Face ID / Touch ID).
+5. Accessories & Bill Availability (Original Box, Brand Charger, Valid Invoice).
+
+## Accepted Brands & Product Scope
+- Smartphones: Apple, Samsung, OnePlus, Xiaomi, Redmi, Poco, Vivo, iQOO, Oppo, Realme, Motorola, Infinix, Tecno, Google Pixel, Nothing.
+- Tablets: Apple iPad, Samsung Galaxy Tab, OnePlus Pad, Xiaomi Pad, Realme Pad.
+- Laptops: Apple MacBook (Air & Pro).
+- Watches: Apple Watch (Series 3 to Ultra 2).
+
+## Full Sitemap Index Reference
+- Sitemap Index: https://www.sellnservice.com/sitemap-index.xml
+- Pages Sitemap: https://www.sellnservice.com/sitemap-pages.xml
+- Products Sitemap: https://www.sellnservice.com/sitemap-products.xml
+- Images Sitemap: https://www.sellnservice.com/sitemap-images.xml
+- Blogs Sitemap: https://www.sellnservice.com/sitemap-blogs.xml

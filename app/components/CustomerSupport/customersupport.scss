@@ -1,0 +1,161 @@
+@use "../../styles/responsive.scss";
+
+.customer-support-wrapper {
+  position: fixed;
+  bottom: 10px;
+  right: 90px;
+  z-index: 10000;
+  width: 80px;
+  height: 220px; 
+
+  @media screen and (min-width: 1440px) and (max-width: 1650px) {
+    right: 60px !important;
+  }
+
+  @include responsive.md {
+    right: 2px;
+  }
+}
+
+.customer-support-container {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: var(--sec-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  cursor: pointer;
+  position: relative;
+  bottom: -120px;
+  right: -25px;
+
+
+  &:hover {
+    background-color: #0f4c5c;
+  }
+
+  @include responsive.md {
+    right: -4px !important;
+    width: 50px;
+    height: 50px;
+    bottom: -152px;
+  }
+}
+
+.support-item {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: var(--sec-color);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 1px;
+  bottom: 8px;
+  opacity: 0;
+  transform: translateY(0) scale(0.5);
+  transition: all 0.4s ease;
+  pointer-events: none;
+}
+
+.support-item p {
+  display: none;
+}
+
+.customer-support-wrapper.open .item-1 {
+  transform: translateY(-60px) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+  bottom: 55px;
+
+  @include responsive.md {
+    transform: translateY(-60px) scale(1);
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 26px;
+  }
+
+  &:hover {
+    cursor: pointer;
+
+    p {
+      display: block;
+      position: absolute;
+      right: 60px;
+      background-color: #0f4c5c;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+  }
+}
+
+.support-item p {
+  display: none;
+}
+
+.customer-support-wrapper.open .item-2 {
+  transform: translateY(-130px) scale(1);
+  opacity: 1;
+  bottom: 54px;
+  transition-delay: 0.05s;
+  pointer-events: auto;
+
+  @include responsive.md {
+    transform: translateY(-103px) scale(1);
+    width: 50px;
+    height: 50px;
+    right: 26px;
+    bottom: 39px;
+  }
+
+  &:hover {
+    cursor: pointer;
+
+    p {
+      display: block;
+      position: absolute;
+      right: 60px;
+      background-color: #0f4c5c;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+  }
+}
+
+.phone {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-left: 25px;
+  background-color: #25d366;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  gap: 10px;
+  font-size: 18px;
+  z-index: 10000;
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  display: none;
+
+  @include responsive.md {
+    display: flex;
+    width: 50px;
+    margin-left: 0px;
+    bottom: 29px;
+    left: 29px;
+  }
+}

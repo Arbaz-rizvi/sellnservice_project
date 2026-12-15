@@ -1,0 +1,19 @@
+@use "../../styles/responsive.scss";
+.mostsellingbarnd-container {
+  // height: 400px;
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+
+  // background-color: red;
+
+  .mostselling-inner-container {
+    width: 90%;
+    // height: 100%;
+    // background-color: red;
+    text-align: center;
+    @include responsive.md {
+      width: 90%;
+    }
+  }
+}

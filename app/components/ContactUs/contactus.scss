@@ -1,0 +1,591 @@
+@use "../../styles/responsive.scss";
+
+.contact-use-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+@include responsive.md {
+    margin-bottom: 0px;
+  }
+
+  .inner-contact-use-container {
+    width: 80%;
+
+    @include responsive.md {
+      width: 90%;
+    }
+
+    .architecting-seamless-container {
+      width: 100%;
+      // height: 350px;
+      background-color: #0f4c5c;
+      margin-top: 20px;
+      border-radius: 20px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+
+      @include responsive.md {
+        padding: 20px;
+      }
+
+      h3 {
+        font-size: 35px;
+        color: white;
+        font-weight: 600;
+        line-height: 1.2;
+        margin-bottom: 15px;
+
+        @include responsive.md {
+          font-size: 20px !important;
+          margin-bottom: 10px;
+        }
+
+        span {
+          color: #bae0f3;
+        }
+      }
+
+      p {
+        color: #acdbf3;
+        font-size: 14px;
+
+        @include responsive.md {
+          font-size: 11px !important;
+        }
+      }
+
+      .button-container {
+        width: 100%;
+        // height: 80px;
+        // background-color: white;
+        margin-top: 20px;
+        display: flex;
+        gap: 20px;
+
+        button {
+          color: white;
+          background-color: #195d73;
+          border-radius: 20px;
+          width: 200px;
+          height: 35px;
+          // padding: 5px 20px;
+          font-size: 12px;
+
+          @include responsive.md {
+            font-size: 10px;
+            height: 31px;
+          }
+
+          .icon {
+            margin-right: 10px;
+            font-size: 13px;
+            color: #acdbf3;
+          }
+        }
+      }
+    }
+
+    .contact-us-info-container {
+      width: 100%;
+      margin-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 30px;
+
+      @include responsive.md {
+        flex-direction: column-reverse;
+        gap: 20px;
+      }
+
+      // .get-in-touch-container {
+      //   width: 40%;
+
+      //   @include responsive.md {
+      //     width: 100%;
+      //   }
+
+      //   h3 {
+      //     font-size: 20px;
+      //     font-weight: 600;
+
+      //     @include responsive.md {
+      //       font-size: 14px;
+      //     }
+      //   }
+
+      //   span {
+      //     font-size: 13px;
+
+      //     @include responsive.md {
+      //       font-size: 11px;
+      //     }
+      //   }
+
+      //   .get-in-touch-card {
+      //     width: 80%;
+      //     height: 100px;
+      //     background-color: #ebebeb;
+      //     margin-top: 20px;
+      //     border-radius: 20px;
+      //     display: flex;
+
+      //     @include responsive.md {
+      //       width: 100%;
+      //       height: 80px !important;
+      //     }
+
+      //     .icon-container {
+      //       width: 20%;
+      //       height: 100%;
+      //       // background-color: blue;
+      //       display: flex;
+      //       justify-content: center;
+      //       align-items: center;
+
+      //       .icon {
+      //         font-size: 20px;
+      //         background-color: #0f4c5c;
+      //         padding: 10px;
+      //         color: white;
+      //         border-radius: 10px;
+
+      //         @include responsive.md {
+      //           font-size: 11px;
+      //         }
+      //       }
+      //     }
+
+      //     .get-in-touch-card-text {
+      //       width: 80%;
+      //       height: 100%;
+      //       display: flex;
+      //       flex-direction: column;
+      //       justify-content: center;
+      //       align-items: start;
+      //       padding-left: 5px;
+
+      //       h3 {
+      //         font-size: 17px;
+      //         font-weight: 600;
+
+      //         @include responsive.md {
+      //           font-size: 14px;
+      //         }
+      //       }
+
+      //       p {
+      //         font-size: 12px;
+      //         margin-bottom: 5px;
+      //         color: #40484c;
+
+      //         @include responsive.md {
+      //           font-size: 11px;
+      //           margin-top: 0px;
+      //         }
+      //       }
+
+      //       span {
+      //         font-size: 12px;
+      //         // font-weight: 600;
+      //         color: #0b3944;
+
+      //         @include responsive.md {
+      //           font-size: 11px;
+      //         }
+      //       }
+      //     }
+      //   }
+      // }
+
+      .get-in-touch-container {
+        width: 40%;
+
+        @include responsive.md {
+          width: 100%;
+        }
+
+        .get-in-touch-header {
+          // margin-bottom: 35px;
+
+          h3 {
+            font-size: 30px;
+            font-weight: 700;
+            color: #101820;
+            // margin-bottom: 12px;
+            position: relative;
+            display: inline-block;
+
+            &::after {
+              content: "";
+              position: absolute;
+              width: 90px;
+              height: 3px;
+              background: #fde21c;
+              border-radius: 20px;
+              left: 0;
+              bottom: -6px;
+              @include responsive.md {
+                width: 60px;
+                height: 2px;
+              }
+            }
+
+            @include responsive.md {
+              font-size: 20px;
+            }
+          }
+
+          span {
+            display: block;
+            font-size: 15px;
+            color: #50565c;
+            margin-top: 18px;
+            margin-bottom: 20px;
+
+            @include responsive.md {
+              font-size: 11px;
+               margin-top: 12px;
+            }
+          }
+        }
+
+        .get-in-touch-card {
+          width: 100%;
+          min-height: 90px;
+          display: flex;
+          align-items: center;
+          gap: 22px;
+          padding: 20px 5px;
+          text-decoration: none;
+          color: #111;
+          border-bottom: 1px solid #dedede;
+          transition: all 0.3s ease;
+
+          &:first-of-type {
+            border-top: 1px solid #dedede;
+          }
+
+          &:last-child {
+            border-bottom: none;
+          }
+
+          &:hover {
+            .icon-container {
+              background-color: #0f4c5c;
+              transform: translateY(-3px);
+            }
+
+            .arrow-icon {
+              transform: translateX(7px);
+              color: #0f4c5c;
+            }
+          }
+
+          .icon-container {
+            width: 42px;
+            height: 42px;
+            min-width: 42px;
+            background-color: #0095ac;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 17px;
+            color: white;
+            transition: all 0.3s ease;
+
+            @include responsive.md {
+              width: 35px;
+              height: 35px;
+              min-width: 35px;
+              font-size: 13px;
+              border-radius: 10px;
+            }
+          }
+
+          .get-in-touch-card-text {
+            flex: 1;
+
+            h3 {
+              font-size: 17px;
+              font-weight: 700;
+              color: #101010;
+              // margin: 0 0 5px;
+
+              @include responsive.md {
+                font-size: 15px;
+              }
+            }
+
+            p {
+              font-size: 13px;
+              color: #50565c;
+              margin: 0;
+
+              @include responsive.md {
+                font-size: 11px;
+              }
+            }
+          }
+
+          .arrow-icon {
+            font-size: 20px;
+            color: #343b40;
+            transition: all 0.3s ease;
+
+            @include responsive.md {
+              font-size: 15px;
+            }
+          }
+
+          @include responsive.md {
+            min-height: 75px;
+            gap: 15px;
+            padding: 15px 0;
+          }
+        }
+      }
+
+      .contact-user-form {
+        width: 55%;
+        margin-top: 30px;
+        // padding: 30px;
+        border-radius: 20px;
+        background-color: #ffffff;
+
+        @include responsive.md {
+          width: 100%;
+          margin-top: 0px;
+          padding: 20px;
+          border: 1px solid rgb(216, 216, 216);
+        }
+
+        form {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+
+          @include responsive.md {
+            gap: 10px;
+          }
+        }
+
+        .form-row {
+          display: flex;
+          gap: 20px;
+
+          .form-group {
+            width: 100%;
+          }
+        }
+
+        .form-group {
+          display: flex;
+          flex-direction: column;
+          gap: 8px;
+
+          label {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #000000;
+
+            @include responsive.md {
+
+              font-size: 11px;
+            }
+          }
+
+          input,
+          select,
+          textarea {
+            width: 100%;
+            padding: 13px;
+            border-radius: 14px;
+            border: none;
+            background: #e9ebef;
+            font-size: 13px;
+            color: #333;
+            outline: none;
+
+            @include responsive.md {
+              font-size: 11px;
+              padding: 10px;
+              border-radius: 10px;
+            }
+
+            &::placeholder {
+              color: #8c9196;
+            }
+          }
+
+          textarea {
+            height: 140px;
+            resize: none;
+
+            @include responsive.md {
+              height: 100px;
+            }
+          }
+
+          select {
+            appearance: none;
+            cursor: pointer;
+          }
+        }
+
+        .submit-btn {
+          margin-top: 10px;
+          padding: 15px;
+          border-radius: 14px;
+          border: none;
+          background: #0b3c49;
+          color: white;
+          font-size: 18px;
+          font-weight: 600;
+          cursor: pointer;
+          transition: 0.3s ease;
+
+          @include responsive.md {
+            padding: 10px;
+            font-size: 12px;
+            margin-top: 6px;
+          }
+
+          &:hover {
+            background: #092f3a;
+          }
+        }
+      }
+    }
+
+    .our-presence-container {
+      width: 100%;
+      background: #f9fafb;
+      font-family: "Nunito", sans-serif;
+
+      .presence-header {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 25px;
+
+        @include responsive.md {
+          flex-direction: column;
+        }
+
+        .left {
+          .tag {
+            color: var(--sec-color);
+            font-weight: 600;
+            letter-spacing: 1px;
+            font-size: 14px;
+          }
+
+          h2 {
+            font-size: 27px;
+            margin-top: 10px;
+            font-weight: 600;
+            color: #0f172a;
+          }
+        }
+
+        .right {
+          width: 40%;
+          color: #6b7280;
+          font-size: 16px;
+          line-height: 1.6;
+
+          @include responsive.md {
+            width: 100%;
+          }
+        }
+      }
+
+      .presence-cards {
+        display: flex;
+        gap: 30px;
+
+        @include responsive.md {
+          flex-direction: column;
+        }
+
+        .card {
+          position: relative;
+          width: 50%;
+          height: 280px;
+          border-radius: 20px;
+          overflow: hidden;
+
+          @include responsive.md {
+            width: 100%;
+          }
+
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+
+          .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top,
+                rgba(15, 23, 42, 0.8),
+                rgba(15, 23, 42, 0.2));
+          }
+
+          .content {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            color: white;
+
+            h3 {
+              font-size: 22px;
+              margin-bottom: 8px;
+            }
+
+            p {
+              font-size: 14px;
+              color: #d1d5db;
+              margin-bottom: 15px;
+            }
+
+            .bottom {
+              display: flex;
+              align-items: center;
+              gap: 15px;
+
+              button {
+                padding: 10px 16px;
+                border-radius: 10px;
+                border: 1px solid rgba(255, 255, 255, 0.4);
+                background: transparent;
+                color: white;
+                cursor: pointer;
+
+                &:hover {
+                  background: rgba(255, 255, 255, 0.1);
+                }
+              }
+
+              .status {
+                font-size: 14px;
+                color: #d1d5db;
+
+                &.open {
+                  color: #22c55e;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

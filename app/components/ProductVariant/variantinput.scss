@@ -1,0 +1,100 @@
+@use "../../styles/responsive.scss";
+.radio-button-container {
+  width: 100%;
+
+  .radio-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+
+    @include responsive.md {
+      // grid-template-columns: 1fr;
+      gap: 10px;
+    }
+  }
+
+  .radio-button {
+    position: relative;
+
+    input[type='radio'] {
+      position: absolute;
+      opacity: 0;
+      cursor: pointer;
+
+      &:checked + label {
+        border-color: #0f4c5c;
+        background: #f0fdf4;
+      }
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 20px;
+      background: #fff;
+      border: 2px solid #e5e7eb;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      font-weight: 500;
+      color: #1a1a1a;
+      text-align: center;
+      min-height: 56px;
+
+      @include responsive.md {
+        padding: 0;
+        font-size: 15px;
+        min-height: 52px;
+      }
+
+      &:hover {
+        border-color: #0f4c5c;
+      }
+    }
+  }
+}
+
+// Legacy styles below - keeping for backward compatibility
+.legacy-radio-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  cursor: pointer;
+  @include responsive.md {
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18;
+  }
+
+  .radio-button {
+    width: 140px;
+    height: 40px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    @include responsive.md {
+      width: auto;
+      height: 35px;
+      padding: 0px 10px;
+    }
+    .label {
+      cursor: pointer;
+    }
+    .large-radio-button {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+      @include responsive.md {
+        width: 14px !important;
+        height: 14px !important;
+      }
+    }
+  }
+}

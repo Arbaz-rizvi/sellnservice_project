@@ -1,0 +1,144 @@
+@use "../../styles/responsive.scss";
+
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  h2 {
+    font-size: 30px;
+    font-weight: 800;
+
+    // margin-bottom: 20px;
+    @include responsive.md {
+      font-size: 24px !important;
+      margin-bottom: 28px !important;
+      padding: 0;
+    }
+
+  }
+
+  p {
+    font-size: 16px;
+
+    color: #64748b;
+
+    @include responsive.md {
+      font-size: 14px !important;
+      margin-bottom: 30px;
+    }
+  }
+
+  .Brand-container {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+
+    @media (min-width: 720px) and (max-width: 1280px) {
+      // gap: 15px !important;
+      width: 80% !important;
+    }
+
+    @include responsive.md {
+      width: 90% !important;
+      gap: 7px !important;
+      margin-top: -10px !important;
+
+    }
+
+    .brand-items {
+      position: relative;
+      width: 150px;
+      height: 160px;
+      background-color: white;
+      // box-shadow: 3px 3px 8px #0000001a;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+      display: flex;
+      flex-direction: column;
+      border-radius: 15px;
+      justify-content: center;
+      align-items: center;
+      transition: all 0.4s ease-in-out;
+
+      @media (min-width: 720px) and (max-width: 1280px) {
+        width: 150px !important;
+      }
+
+      &:hover {
+        transform: scale(1.12);
+        box-shadow: 2px 2px 15px #00000022;
+      }
+
+      @include responsive.md {
+        // box-shadow: 0 2px 4px rgba(0, 0, 0, .08);
+        border: 1px solid #ececec;
+        box-shadow: none;
+        // width: 31%;
+        width:23%;
+        height: 85px;
+        // height: 100px;
+        gap: 1%;
+      }
+
+      .brand-img-container {
+        position: relative;
+        width: 90%;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @include responsive.md {
+          width: 50px !important;
+          height: 100px !important;
+        }
+
+        img {
+          position: relative !important;
+          width: 80px !important;
+          height: auto !important;
+          transition: all 0.4s ease-in-out;
+
+          @include responsive.md {
+            width: 70px !important;
+          }
+        }
+      }
+
+      .brand-name-container {
+        width: 90%;
+        height: 30px;
+        // background-color: blue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @include responsive.md {
+          display: none !important;
+        }
+
+        p {
+          font-size: 14px;
+          font-weight: 500;
+          color: black;
+
+          @include responsive.md {
+            font-size: 10px !important;
+            margin-bottom: 20px;
+
+          }
+        }
+      }
+
+
+    }
+
+  }
+
+}

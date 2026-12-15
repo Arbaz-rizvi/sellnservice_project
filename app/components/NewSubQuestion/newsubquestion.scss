@@ -1,0 +1,172 @@
+@use "../../styles/responsive.scss";
+
+.newsubquestion-container {
+  width: 100%;
+
+  .subquestion-header {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+    @include responsive.md {
+      padding-left: 0px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 550;
+    }
+
+    p {
+      color: rgb(157, 157, 157);
+      font-size: 14px;
+    }
+  }
+
+  .questions-container {
+    width: 100%;
+    height: 130px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    @include responsive.md {
+      height: auto;
+      padding: 10px;
+    }
+
+    .defects-header {
+      width: 95%;
+      height: 16%;
+      // background-color: red;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+
+      @include responsive.md {
+        padding: 8px 0px;
+      }
+
+      .icon {
+        padding: 10px;
+        background-color: rgb(234, 234, 234);
+        border-radius: 5px;
+      }
+
+      h3 {
+        // margin-left: 15px;
+        font-size: 20px;
+        font-weight: 600;
+
+        @include responsive.md {
+          font-size: 16px;
+          // margin-left: 10px;
+        }
+      }
+    }
+
+    .defects-body {
+      width: 95%;
+      height: 60%;
+      border-bottom: 1px solid rgb(194, 194, 194);
+      border-top: 1px solid rgb(194, 194, 194);
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      gap: 10px;
+
+      @include responsive.md {
+        flex-wrap: wrap;
+        width: 100% !important;
+        padding: 10px 0px;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .selected-question{
+        cursor: pointer;
+      }
+      .defects-buttons{
+        cursor: pointer;
+      }
+
+      .selected-question {
+        width: 140px;
+        height: 40px;
+        background-color: var(--sec-color);
+        border-radius: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 11px;
+        align-items: center;
+        font-weight: 600;
+        color: white;
+         border:1.5px solid #0f4c5c;
+        // border: 1px solid #0f4c5c;
+        // box-shadow: 0 0 5px #0F4C5C,
+        //       0 0 7px #0F4C5C,
+        //       0 0 7px #0F4C5C;
+
+        @include responsive.md {
+          justify-content: center;
+          width: 140px;
+          height: 30px;
+          font-size: 10px;
+         color: white;
+          background-color: var(--sec-color);
+         border:1.5px solid #0f4c5c;
+        }
+      }
+
+      .defects-buttons {
+        width: 140px;
+        height: 40px;
+        color:#0F4C5C;
+        border:1.5px solid #0f4c5c;
+        border-radius: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 11px;
+        text-align: center;
+        font-weight: 600;
+        // text-align: center;
+        cursor: pointer;
+
+        @include responsive.md {
+          justify-content: center;
+          width: 140px;
+          height: 30px;
+          font-size: 10px;
+          color: black;
+          background-color: white;
+          border: 1px solid rgb(210, 210, 210);
+        }
+      }
+    }
+  }
+
+  .no-defects-button-container {
+    width: 100%;
+    height: 8%;
+    margin-top: 3%;
+    background-color: white;
+    border-top: 1px solid var(--primary-color-gr);
+    border-bottom: 1px solid var(--primary-color-gr);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+
+    // color: white;
+    button {
+      width: 100%;
+      height: 100%;
+    }
+  }
+}

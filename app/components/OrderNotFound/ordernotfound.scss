@@ -1,0 +1,51 @@
+@use "../../styles/responsive.scss";
+.page-not-found {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .inner-page-not-found {
+    width: 80%;
+    // height: 500px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    // background-color: aqua;
+
+    .page-not-found-body {
+      width: 40%;
+      height: 80%;
+      img {
+        position: relative !important;
+      }
+    }
+    .footer-text-container{
+        width: 100%;
+        height: 40px;
+        // background-color: red;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        span{
+            font-size: 18px;
+            color: #002e5e;
+            font-weight: 600;
+        }
+    }
+    .go-to-home-button-container{
+        width: 100%;
+        height: 50px;
+        // background-color: lime;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .home-navigation{
+            padding: 10px 20px;
+            background-color: #002e5e;
+            color: white;
+            border-radius: 10px;
+        }
+    }
+  }
+}

@@ -1,0 +1,257 @@
+@use "../../styles/responsive.scss";
+
+.order-details-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+
+  .inner-order-details-page-container {
+    width: 80%;
+    height: auto;
+    display: flex;
+    gap: 2%;
+    margin-top: 30px;
+    @include responsive.md {
+      flex-direction: column;
+    }
+    @include responsive.lg{
+      flex-direction: column !important;
+      width: 90% !important;
+    }
+
+    .pickup-detail-container {
+      width: 70%;
+      height: auto;
+      box-shadow: 0px 0px 8px #0000001a;
+      border-radius: 20px;
+      @include responsive.md {
+        width: 100%;
+      }
+      @include responsive.lg{
+        width: 100% !important;
+        background-color: white;
+      }
+
+      .pickup-detail-header {
+        width: 100%;
+        height: 50px;
+        background-color: var(--primary-color-gr);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px 20px 0px 0px;
+
+        span {
+          color: white;
+          font-size: 20px;
+          font-weight: 500;
+          @include responsive.md {
+            font-size: 15px;
+          }
+        }
+      }
+
+      .inner-pickup-detaail-container {
+        width: 100%;
+        height: auto;
+        padding: 0px 20px;
+        padding-bottom: 25px;
+
+        .information-container {
+          width: 100%;
+          height: 50px;
+          display: flex;
+          align-items: center;
+          border-bottom: 1px solid rgb(158, 158, 158);
+          gap: 10px;
+          @include responsive.lg {
+            height: 62px !important;
+          }
+
+          span {
+            font-size: 16px;
+            @include responsive.md {
+              font-size: 10px;
+            }
+            @include responsive.lg {
+              font-size: 18px;
+            }
+          }
+
+          p {
+            font-size: 16px;
+            font-weight: 550;
+            @include responsive.md {
+              font-size: 12px;
+            }
+            @include responsive.lg {
+              font-size: 18px;
+            }
+          }
+        }
+      }
+    }
+
+    .device-detail-container {
+      width: 28%;
+      height: auto;
+      //   background-color: black;
+      box-shadow: 0px 0px 8px #0000001a;
+
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-bottom: 30px;
+      @include responsive.md {
+        width: 100%;
+      }
+      @include responsive.lg {
+        width: 100% !important;
+        margin-top: 30px !important;
+        background-color: white;
+      }
+      .device-image-container {
+        width: 60%;
+        height: 170px;
+        background-color: rgb(254, 254, 254);
+        border: 1px solid black;
+        margin-top: 40px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        @include responsive.lg{
+          width: 30% !important;
+          height: 200px !important;
+        }
+
+        img {
+          position: relative !important;
+          width: auto !important;
+          height: 140px !important;
+        }
+      }
+
+      .device-name-container {
+        width: auto;
+        height: 40px;
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-bottom: 2px solid rgb(0, 0, 0);
+
+        span {
+          color: rgb(0, 0, 0);
+          font-size: 20px;
+        }
+      }
+
+      .device-varient-container {
+        width: 100%;
+        height: 40px;
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        button {
+          background-color: var(--primary-color-gr);
+          border-radius: 5px;
+          color: white;
+          font-size: 15px;
+          padding: 5px 13px;
+        }
+      }
+
+      .price-container {
+        width: 100%;
+        margin-top: 8px;
+        border-top: 1px solid rgb(0, 0, 0);
+        border-bottom: 1px solid rgb(0, 0, 0);
+        display: flex;
+        padding: 10px 16px;
+        align-items: center;
+        gap: 10px;
+
+        p {
+          color: rgb(0, 0, 0);
+          font-size: 18px;
+          @include responsive.lg{
+            font-size: 22px;
+            margin-left: 20px;
+          }
+        }
+
+        span {
+          color: rgb(0, 0, 0);
+          font-size: 18px;
+          @include responsive.lg{
+            font-size: 22px;
+          }
+        }
+      }
+
+      .device-evaluation-container {
+        width: 90%;
+        height: auto;
+        background-color: white;
+        margin-top: 15px;
+        border: 1px solid black;
+        border-radius: 10px;
+
+        .evaluation-header {
+          width: 100%;
+          height: 40px;
+          background-color: var(--primary-color);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 10px 10px 0px 0px;
+
+          span {
+            color: white;
+            font-size: 19px;
+            font-weight: 550;
+          }
+        }
+
+        .phone-makes-call-container {
+          width: 100%;
+          height: auto;
+          display: flex;
+          border-bottom: 1px solid black;
+          padding-left: 20px;
+          flex-direction: column;
+          padding: 10px 20px;
+
+          span {
+            font-size: 15px;
+            font-weight: 550;
+            padding-bottom: 8px;
+            @include responsive.lg{
+              font-size: 18px !important;
+              padding-bottom: 8px !important;
+
+            }
+          }
+
+          p {
+            font-size: 15px;
+            padding-bottom: 8px;
+
+            @include responsive.lg{
+              font-size: 18px !important;
+            }
+            // padding-left: 10px;
+          }
+        }
+        .phone-makes-call-container:last-child {
+          border-bottom: none;
+        }
+      }
+    }
+  }
+}

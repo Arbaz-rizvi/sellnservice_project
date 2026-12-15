@@ -1,0 +1,286 @@
+@use "../../styles/responsive.scss";
+.terms-and-conditions-container{
+  width: 100%;
+  padding: 48px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .terms-and-conditions-header{
+    width: 100%;
+    max-width: 780px;
+    margin-bottom: 15px;
+    text-align: center;
+
+    h1 {
+      margin: 0 0 8px;
+      color: #102e46;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -1.2px;
+
+      span {
+        color: #0799b8;
+      }
+    }
+
+    .cookie-subtitle {
+      max-width: 570px;
+      margin: 0 auto 12px;
+      color: #5b6b85;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .effective-date {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      padding: 9px 22px;
+      border: 1px solid #c9edf5;
+      border-radius: 30px;
+      background: #e8f8fc;
+      color: #08617b;
+      font-size: 13px;
+      font-weight: 500;
+    }
+  }
+
+  .terms-and-conditions {
+    width: 100%;
+    max-width: 980px;
+    padding: 19px;
+    border: 1px solid #e2edf3;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 8px 30px rgba(21, 64, 88, 0.04);
+
+    .terms-and-conditions-overview {
+      padding: 20px 26px;
+      margin-bottom: 0;
+      border-radius: 12px;
+      background: #f0f9fc;
+
+      h2 {
+        margin: 0 0 8px;
+        color: #102e46;
+        font-size: 19px;
+        font-weight: 700;
+      }
+
+      p {
+        margin: 0;
+        color: #53647f;
+        font-size: 14px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+      }
+    }
+
+    .terms-and-conditions-sections {
+      .terms-and-conditions-section {
+        display: grid;
+        grid-template-columns: 56px minmax(0, 1fr);
+        align-items: start;
+        // gap: 20px;
+        padding: 17px 10px;
+        border-bottom: 1px solid #dce6ed;
+
+        &:last-child {
+          border-bottom: none;
+        }
+
+        .terms-and-conditions-number {
+          width: 35px;
+          height: 35px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 10px;
+          background: #e8f8fc;
+          color: #08718b;
+          font-size: 15px;
+          font-weight: 700;
+        }
+
+        .terms-and-conditions-section-content {
+          min-width: 0;
+
+          h4 {
+            margin: 3px 0 5px;
+            color: #102e46;
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.4;
+          }
+
+          p {
+            margin: 0;
+            color: #53647f;
+            font-size: 14px;
+            line-height: 1.65;
+            overflow-wrap: anywhere;
+          }
+
+          .terms-and-conditions-types {
+            p + p {
+              margin-top: 1px;
+            }
+
+            strong {
+              color: #40516a;
+              font-weight: 650;
+            }
+          }
+        }
+      }
+    }
+
+    .terms-and-conditions-footer {
+      margin-top: 3px;
+      padding: 14px 26px;
+      border-radius: 11px;
+      background: #f0f9fc;
+      color: #102e46;
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+
+  @include responsive.md {
+    padding: 32px 16px 40px;
+
+    .terms-and-conditions-header {
+      h1 {
+        font-size: 29px;
+      }
+
+      .terms-and-conditions-subtitle {
+        max-width: 540px;
+        font-size: 14px;
+      }
+    }
+
+    .terms-and-conditions {
+      padding: 13px;
+
+      .terms-and-conditions-overview {
+        padding: 18px;
+
+        h2 {
+          font-size: 18px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+      }
+
+      .terms-and-conditions-sections {
+        .terms-and-conditions-section {
+          grid-template-columns: 42px minmax(0, 1fr);
+          gap: 13px;
+          padding: 17px 4px;
+
+          .terms-and-conditions-number {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            font-size: 16px;
+          }
+
+          .terms-and-conditions-section-content {
+            h4 {
+              font-size: 17px;
+            }
+
+            p {
+              font-size: 13px;
+            }
+          }
+        }
+      }
+
+      .terms-and-conditions-footer {
+        padding: 13px 18px;
+        font-size: 13px;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 26px 12px 30px;
+
+    .terms-and-conditions-header {
+      margin-bottom: 18px;
+
+      h1 {
+        font-size: 25px;
+        letter-spacing: -0.7px;
+      }
+
+      .terms-and-conditions-subtitle {
+        font-size: 13px;
+        line-height: 1.6;
+      }
+
+      .effective-date {
+        padding: 8px 15px;
+        font-size: 12px;
+      }
+    }
+
+    .terms-and-conditions {
+      padding: 10px;
+      border-radius: 12px;
+
+      .terms-and-conditions-overview {
+        padding: 15px;
+        border-radius: 9px;
+
+        h2 {
+          font-size: 17px;
+        }
+
+        p {
+          font-size: 13px;
+          line-height: 1.7;
+        }
+      }
+
+      .terms-and-conditions-sections {
+        .terms-and-conditions-section {
+          grid-template-columns: 34px minmax(0, 1fr);
+          gap: 10px;
+          padding: 16px 2px;
+
+          .terms-and-conditions-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 9px;
+            font-size: 14px;
+          }
+
+          .terms-and-conditions-section-content {
+            h4 {
+              margin-top: 2px;
+              font-size: 15px;
+            }
+
+            p {
+              font-size: 12px;
+              line-height: 1.7;
+            }
+          }
+        }
+      }
+
+      .terms-and-conditions-footer {
+        padding: 12px;
+        font-size: 12px;
+      }
+    }
+  }
+}

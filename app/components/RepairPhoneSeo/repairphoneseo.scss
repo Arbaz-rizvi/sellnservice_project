@@ -1,0 +1,84 @@
+@use "../../styles/responsive.scss";
+.repair-seo-container {
+  width: 100%;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .inner-repair-seo-container {
+    width: 80%;
+     @include responsive.md {
+      width: 90% !important;
+    }
+    h2 {
+      font-size: 20px !important;
+      font-weight: bold;
+      margin-top: 18px;
+       @include responsive.md {
+        font-size: 15px !important;
+        margin-bottom: 4px !important;
+      }
+    }
+    p {
+      margin-top: 10px;
+      color: #707070;
+        @include responsive.md {
+        font-size: 13px;
+        margin: 0px !important;
+      }
+       .repair-seo-link{
+            color: rgba(0, 0, 255, 0.576);
+            font-weight: 600;
+            // text-decoration: underline;
+          }
+    }
+    ul {
+      list-style: none; // removes default bullets
+      padding: 0;
+      margin: 0;
+
+      li {
+        font-weight: 500;
+        padding: 8px 0px;
+        // margin-bottom: 6px;
+        border-radius: 6px;
+        // background-color: #f5f5f5;
+
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px !important;
+        font-weight: 600;
+        color: #707070;
+          @include responsive.md {
+             padding: 4px 0px !important;
+          }
+        
+        &::before {
+          content: "✔";
+          color: #707070 !important;
+          // font-weight: thick !important;
+        }
+      }
+      span {
+          display: block;
+          font-size: 15px;
+          font-weight: 400;
+          line-height: 1.5;
+          margin-left: 23px;
+          color: #707070;
+          @include responsive.md {
+            font-size: 13px !important;
+          }
+           .repair-seo-link{
+            color: rgba(0, 0, 255, 0.576);
+            font-weight: 600;
+            // text-decoration: underline;
+          }
+          @include responsive.md{
+            margin-left: 0px;
+          }
+        }
+    }
+  }
+}

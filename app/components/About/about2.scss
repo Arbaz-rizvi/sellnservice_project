@@ -1,0 +1,203 @@
+@use "../../styles/responsive.scss";
+
+.about-page {
+  width: min(1200px, 92%);
+  margin: auto;
+  padding: 60px 0;
+
+  @include responsive.md {
+    padding: 40px 0;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: 50px;
+
+    @include responsive.md {
+      margin-bottom: 30px;
+    }
+
+    span {
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 30px;
+      background: rgba(15, 76, 92, 0.08);
+      color: #0f4c5c;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      margin-top: 18px;
+      font-size: 35px;
+      color: #1d1d1d;
+      font-weight: 800;
+
+      @include responsive.md {
+        font-size: 30px;
+      }
+
+      @include responsive.sm {
+        font-size: 28px;
+      }
+    }
+
+    p {
+      max-width: 700px;
+      margin: 0 auto 0;
+      color: #777;
+      font-size: 16px;
+
+      @include responsive.md {
+        font-size: 14px;
+      }
+
+      @include responsive.sm {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+/* ---------- Timeline ---------- */
+
+.timeline {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 40px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #d9e4e7;
+
+    @include responsive.md {
+      display: none;
+    }
+  }
+
+  &__item {
+    position: relative;
+    margin-bottom: 20px;
+  }
+
+  &__line {
+    position: absolute;
+    left: 0;
+    top: 20px;
+    width: 80px;
+    display: flex;
+    justify-content: center;
+
+    @include responsive.md {
+      display: none;
+    }
+
+    span {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #0f4c5c;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 700;
+      z-index: 2;
+    }
+  }
+
+  &__content {
+    margin-left: 120px;
+    margin-bottom: 100px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    @include responsive.md {
+      margin-left: 0;
+      flex-direction: column-reverse;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+  }
+
+  &__text {
+    flex: 1;
+
+    h2 {
+      font-size: 34px;
+      color: #0f4c5c;
+      margin-bottom: 18px;
+      position: relative;
+
+      @include responsive.md {
+        font-size: 26px;
+      }
+
+      &::after {
+        content: "";
+        width: 70px;
+        height: 3px;
+        background: #0f4c5c;
+        display: block;
+        margin-top: 10px;
+        border-radius: 30px;
+      }
+    }
+
+    p {
+      color: #666;
+      line-height: 1.4;
+      font-size: 15px;
+      text-align: justify;
+
+      @include responsive.md {
+        text-align: start;
+      }
+    }
+  }
+
+  &__image {
+    flex: 0 0 420px;
+    height: 240px;
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+
+    @include responsive.md {
+      width: 100%;
+      flex: none;
+      height: 230px;
+    }
+
+    img {
+      object-fit: cover;
+      transition: 0.5s;
+    }
+
+    &:hover img {
+      transform: scale(1.08);
+    }
+  }
+
+  .reverse {
+    @include responsive.md {
+      margin-bottom: 30px;
+    }
+
+    .timeline__content {
+      @include responsive.lg {
+        flex-direction: row-reverse;
+      }
+
+      @include responsive.md {
+        flex-direction: column;
+      }
+    }
+  }
+}

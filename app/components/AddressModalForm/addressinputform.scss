@@ -1,0 +1,237 @@
+@use "../../styles/responsive.scss";
+.addres-input-container {
+  width: 100%;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 30px;
+  border-radius: 10px;
+  // background-color: red;
+  form {
+    height: 100%;
+  }
+  @include responsive.md {
+    height: auto !important;
+    padding: 10px 0px !important;
+  }
+
+  .add-address-container {
+    width: 100%;
+    height: 22%;
+    display: flex;
+    flex-direction: column;
+    // background-color: red;
+
+    .input-error {
+      border: 1px solid #f5222d;
+      border-radius: 5px;
+    }
+
+    input {
+      border: 1px solid #bbb;
+      width: 100%;
+      height: 90%;
+      border-radius: 5px;
+      padding-left: 10px;
+      box-shadow: 1px 2px 8px #0000001a;
+      @include responsive.md {
+        height: 40px !important;
+      }
+    }
+    input:focus {
+      outline: none;
+      border: 2px solid var(--sec-color);
+    }
+
+    span {
+      font-weight: 550;
+      font-size: 16px;
+
+      @include responsive.md {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .Street-contianer {
+    width: 100%;
+    height: 22%;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    display: flex;
+    @include responsive.md {
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .street {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 0px 10px 0px 0px;
+      @include responsive.md {
+        width: 100% !important;
+        padding: 0px !important;
+      }
+      .input-error {
+        border: 1px solid #f5222d;
+        border-radius: 5px;
+      }
+
+      input {
+        border: 1px solid #bbb;
+        width: 100%;
+        height: 90%;
+        border-radius: 5px;
+        padding-left: 10px;
+        box-shadow: 1px 2px 8px #0000001a;
+        @include responsive.md {
+          height: 40px !important;
+        }
+      }
+      input:focus {
+        outline: none;
+        border: 2px solid var(--sec-color);
+      }
+
+      span {
+        font-weight: 550;
+        font-size: 16px;
+
+        @include responsive.md {
+          font-size: 14px;
+        }
+      }
+    }
+
+    .nearest-landmark {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 0px 0px 0px 10px;
+      @include responsive.md {
+        width: 100% !important;
+        padding: 0px !important;
+      }
+      .input-error {
+        border: 1px solid #f5222d;
+        border-radius: 5px;
+      }
+
+      input {
+        border: 1px solid #bbb;
+        width: 100%;
+        height: 90%;
+        border-radius: 5px;
+        padding-left: 10px;
+        box-shadow: 1px 2px 8px #0000001a;
+        @include responsive.md {
+          height: 40px !important;
+        }
+      }
+      input:focus {
+        outline: none;
+        border: 2px solid var(--sec-color);
+      }
+
+      span {
+        font-weight: 550;
+        font-size: 16px;
+
+        @include responsive.md {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+
+  .state-container {
+    width: 100%;
+    height: 22%;
+    margin-top: 15px;
+    display: flex;
+    @include responsive.md {
+      flex-direction: column !important;
+      gap: 13px !important;
+    }
+    .state {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 0px 10px 0px 0px;
+      @include responsive.md {
+        width: 100% !important;
+        padding: 0px !important;
+      }
+      span {
+        font-weight: 550;
+        font-size: 16px;
+
+        @include responsive.md {
+          font-size: 14px;
+        }
+      }
+      .css-13cymwt-control {
+        box-shadow: 1px 2px 8px #0000001a;
+      }
+      .input-error {
+        border: 1px solid #f5222d;
+        border-radius: 5px;
+      }
+    }
+    .city {
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 0px 0px 0px 10px;
+      @include responsive.md {
+        width: 100% !important;
+        padding: 0px !important;
+      }
+      span {
+        font-weight: 550;
+        font-size: 16px;
+
+        @include responsive.md {
+          font-size: 14px;
+        }
+      }
+      .css-13cymwt-control {
+        box-shadow: 1px 2px 8px #0000001a;
+      }
+      .input-error {
+        border: 1px solid #f5222d;
+        border-radius: 5px;
+      }
+    }
+  }
+  .submit-button-container {
+    width: 100%;
+    height: 20%;
+    // background-color: red;
+    padding-bottom: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: last baseline;
+    @include responsive.md {
+      padding-bottom: 0px;
+      margin-top: 20px !important;
+    }
+    button {
+      width: 30%;
+      height: 45px;
+      background-color: #0095ac;
+      color: white;
+      font-weight: 600;
+      border-radius: 10px;
+      @include responsive.md {
+        height: 40px;
+        font-size: 15px;
+      }
+    }
+  }
+}

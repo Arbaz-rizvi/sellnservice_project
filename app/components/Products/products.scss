@@ -1,0 +1,295 @@
+@use "../../styles/responsive.scss";
+
+.series-container-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include responsive.md {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .series-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 20px;
+    justify-content: space-around;
+
+    @include responsive.md {
+      margin-bottom: 5px !important;
+      flex-wrap: nowrap !important;
+      margin: 7px !important;
+      padding: 8px 0px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      white-space: nowrap;
+    }
+
+    .series-title {
+      margin: 0px;
+      padding: 0px;
+
+      @include responsive.md {
+        font-size: 10px;
+      }
+
+    }
+
+    .series {
+      margin: 8px;
+      height: 3rem;
+      background-color: white;
+      cursor: pointer;
+      display: block;
+      padding: 14px;
+      border: 0.5px solid;
+      border-color: #cdc5c5;
+      border-radius: 20px;
+
+      @include responsive.md {
+        width: 100px !important;
+        height: auto !important;
+        padding: 6.3px 13px !important;
+        margin: 3px !important;
+        border-radius: 20px;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 0px !important;
+      }
+
+      h6 {
+        font-weight: 400;
+        color: #a1a1a1;
+        text-align: center;
+      }
+    }
+
+    :hover {
+      border-color: #394b38;
+      color: #394b38;
+
+      h6 {
+        color: #394b38;
+      }
+    }
+  }
+}
+
+.products-container {
+  display: flex;
+  justify-content: center;
+
+  .inner-products-container {
+    width: 80%;
+    flex-wrap: wrap;
+    flex-direction: row;
+    display: flex;
+    gap: 38px;
+    justify-content: center;
+    border-bottom: 1px solid #c5c5c5;
+    padding-bottom: 40px;
+
+    @include responsive.md {
+      width: 100% !important;
+      gap: 25px 30px !important;
+      margin-top: 25px;
+    }
+
+    .cards-container {
+      margin-top: 15px;
+      width: 198px;
+      height: 245px;
+      background-color: white;
+      border-radius: 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      box-shadow: 0px 0px 5px #cdcdcd;
+
+      @include responsive.md {
+        width: 140px !important;
+        height: 180px;
+        margin-top: 0px !important;
+      }
+
+      .cards-image-container {
+        width: 94%;
+        height: 61%;
+        background-color: white;
+        border-radius: 10px 10px 0px 0px;
+        position: relative !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-bottom: 1px solid #cbcbcb;
+
+        img {
+          width: auto !important;
+          height: 110px !important;
+          position: relative !important;
+
+          @include responsive.md {
+            height: 90px !important;
+          }
+        }
+      }
+
+      .models-container {
+        width: 94%;
+        height: 33.5%;
+        background-color: white;
+        border-radius: 0px 0px 10px 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .models-name-container {
+          width: 100%;
+          min-height: 45px;
+          background-color: rgb(245, 245, 245);
+          color: rgb(0, 0, 0);
+          text-align: center;
+          font-weight: 400;
+          justify-content: center;
+          display: flex;
+          align-items: center;
+          font-size: 14px;
+          box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+
+          @include responsive.md {
+            min-height: 34px;
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.device-selection-container {
+  // max-width: 1400px;
+  width: 80%;
+  margin: 0 auto;
+  padding: 24px 40px 60px;
+  background: #f8fafc;
+  min-height: calc(100vh - 200px);
+  overflow-x: hidden;
+
+  @media (min-width: 720px) and (max-width: 1280px) {
+    padding: 24px 10px 60px;
+  }
+
+  @include responsive.md {
+    width: 100% !important;
+    padding: 16px 16px 40px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 12px 12px 30px;
+  }
+}
+
+.device-selection-content {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 40px;
+  width: 100%;
+  min-width: 0;
+
+  @media (min-width: 720px) and (max-width: 1280px) {
+    display: block;
+    // gap: 18px;
+  }
+
+  @include responsive.md {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+// Sidebar
+.sidebar {
+  @include responsive.md {
+    order: 2;
+  }
+}
+
+.main-content {
+  width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+
+  @include responsive.md {
+    order: 1;
+  }
+}
+
+// Devices Grid
+.devices-grid {
+  display: grid;
+  // grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+  width: 100%;
+  // min-width: 0;
+
+  // @media (max-width: 1200px) {
+  //   grid-template-columns: repeat(3, 1fr);
+  //   gap: 20px;
+  // }
+
+  // @include responsive.lg {
+  //   grid-template-columns: repeat(3, 1fr);
+  //   gap: 20px;
+  // }
+
+  // @media (max-width: 900px) {
+  //   grid-template-columns: repeat(2, 1fr);
+  //   gap: 18px;
+  // }
+
+  // @include responsive.md {
+  //   grid-template-columns: repeat(2, 1fr);
+  //   gap: 3% !important;
+  //   display: flex;
+  //   flex-wrap: wrap;
+  //   justify-content: center;
+  // }
+
+  // @media (max-width: 480px) {
+  //   grid-template-columns: 1fr;
+  //   gap: 12px;
+  // }
+  @media (min-width: 720px) and (max-width: 1280px) {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 16px;
+    //  width: 100%;
+  }
+
+  @media (max-width: 1100px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  @media (max-width: 1060px) {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+
+  @media (max-width: 480px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+}

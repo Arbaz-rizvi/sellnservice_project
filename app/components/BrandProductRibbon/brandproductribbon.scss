@@ -1,0 +1,150 @@
+@use "../../styles/responsive.scss";
+.brand-strip-container {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include responsive.md {
+    height: auto !important;
+  }
+  .inner-strip-container {
+    // max-width: 1400px;
+    width: 80%;
+    margin: auto;
+    // margin: 0 auto;
+    // padding: 0 40px;
+    height: 100%;
+    @include responsive.md {
+      width: 95% !important;
+      padding: 0;
+      margin-top: 12px;
+    }
+
+    .ribbon-title-container {
+      width: 100%;
+      height: 65px;
+      display: flex;
+      justify-content: start;
+      align-items: end;
+      //   border-bottom: 1px solid black;
+      @include responsive.md {
+        height: auto !important;
+      }
+      h1 {
+        font-size: 26px;
+        color: #0f4c5c;
+        font-weight: 600;
+        @include responsive.md {
+          font-size: 14px;
+          // text-align: center;
+        }
+      }
+    }
+    .features-container {
+      width: 100%;
+      border-bottom: 1px solid black;
+      display: flex;
+      @include responsive.md {
+        // flex-direction: column;
+        padding-bottom: 10px;
+      }
+      .features {
+        width: 180px;
+        height: 60px;
+        display: flex;
+        justify-content: start;
+        position: relative !important;
+        gap: 6px;
+        align-items: center;
+        @include responsive.md {
+          height: 33px !important;
+        }
+
+        span {
+          font-size: 17px;
+          font-weight: 600;
+          color: var(--primary-color-gr);
+          @include responsive.md {
+            font-size: 13px;
+          }
+        }
+      }
+    }
+    .page-steps {
+      width: 100%;
+      height: 35px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      @include responsive.md {
+              height: 25px;
+         border-bottom: 1px solid #cdcdcd;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        &::-webkit-scrollbar {
+         display: none;
+        }
+      }
+
+      .step-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .steps {
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+        // font-weight: 600;
+        color: #666;
+        text-decoration: none;
+        line-height: 1;
+        transition: color 0.2s ease;
+
+        @include responsive.md{
+          font-size: 10px;
+        }
+
+
+        &:hover {
+          color: #0f4c5c;
+        }
+      }
+
+      // first step (Home faded)
+      .step-item:first-child .steps {
+        opacity: 0.6;
+      }
+
+      // ✅ LAST STEP = ACTIVE (no JS needed)
+      .step-item:last-child .steps {
+        color: #0f4c5c;
+        font-weight: 600;
+        pointer-events: none; // disable click
+        cursor: default;
+      }
+
+      .separator {
+        display: flex;
+        align-items: center;
+        color: #0f4c5c;
+        font-size: 12px;
+
+        @include responsive.md{
+          font-size: 10px;
+        }
+
+        svg {
+          display: block;
+        }
+      }
+    }
+  }
+}

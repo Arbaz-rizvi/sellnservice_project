@@ -1,0 +1,503 @@
+@use "../../styles/responsive.scss";
+
+.address-detail-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .inner-address-detail-container {
+    margin-top: 35px;
+    width: 90%;
+    height: auto;
+    gap: 4%;
+    display: flex;
+    @include responsive.md {
+      flex-direction: column;
+    }
+    @include responsive.lg{
+      flex-direction: column;
+    }
+
+    .body-detail-container {
+      width: 68%;
+      border-radius: 20px;
+      box-shadow: 0px 0px 8px #0000001a;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      background-color: white;
+
+      @include responsive.md {
+        width: 100% !important;
+      }
+      @include responsive.lg {
+        width: 100% !important;
+      }
+
+      .add-address-detail {
+        width: 100%;
+        height: 60px;
+        background-color: var(--primary-color-gr);
+        border-radius: 20px 20px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        span {
+          font-size: 22px;
+          color: #ffffff;
+          @include responsive.md {
+            font-size: 16px;
+          }
+        }
+      }
+
+      .personal-information-container {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+
+        .personal-text-container {
+          width: 100%;
+          height: 70px;
+          display: flex;
+          align-items: center;
+          padding-left: 20px;
+
+          span {
+            font-size: 20px;
+            color: #636262;
+          }
+        }
+
+        .detail-container {
+          width: 96%;
+          height: 110px;
+          // border: 1px solid #d2d2d2;
+          box-shadow: 1px 2px 8px #0000001a;
+          border-radius: 10px;
+          display: flex;
+          flex-wrap: wrap;
+          padding: 5px 0px;
+          @include responsive.md {
+            flex-direction: column;
+            flex-wrap: nowrap;
+          }
+
+          .name-container {
+            width: 50%;
+            height: 40%;
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            padding-left: 20px;
+            // background-color: red;
+            @include responsive.md {
+              width: 100%;
+            }
+
+            &:nth-child(2) {
+              border-left: 1px solid #c1c1c1;
+              @include responsive.md {
+                border-left: none;
+              }
+            }
+
+            p {
+              font-size: 20px;
+              font-weight: 500;
+              color: #636262;
+              @include responsive.md {
+                font-size: 17px;
+              }
+            }
+
+            span {
+              margin-left: 10px;
+              font-size: 20px;
+              color: #636262;
+              @include responsive.md {
+                font-size: 17px;
+              }
+            }
+          }
+        }
+      }
+
+      .add-pickUp-address {
+        width: 100%;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+
+        span {
+          font-size: 20px;
+          color: #636262;
+          @include responsive.md {
+            font-size: 17px;
+          }
+        }
+      }
+
+      .personal-address-container {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+
+        .select-address-container {
+          width: 96%;
+          height: auto;
+          border: 1px solid #d2d2d2;
+          box-shadow: 1px 2px 8px #0000001a;
+          border-radius: 10px;
+          display: flex;
+          flex-wrap: wrap;
+          padding: 10px 0px;
+
+          .address-header {
+            width: 100%;
+            display: flex;
+            padding: 0px 20px;
+            flex-direction: column;
+
+            span {
+              font-size: 19px;
+              padding: 10px 0px;
+              color: #636262;
+            }
+
+            p {
+              color: #636262;
+            }
+          }
+
+          .address-container {
+            width: 100%;
+            height: 70px;
+            margin-top: 10px;
+            border: 1px solid rgb(187, 187, 187);
+            display: flex;
+            align-items: center;
+            border-radius: 10px;
+            padding: 10px;
+            gap: 10px;
+
+            &:hover {
+              cursor: pointer;
+            }
+
+            span {
+              font-size: 17px;
+              font-weight: 500;
+            }
+          }
+
+          .add-address-container {
+            width: 100%;
+            height: 70px;
+            margin-top: 10px;
+            border: 1px solid rgb(187, 187, 187);
+            display: flex;
+            border-radius: 10px;
+            align-items: center;
+
+            button {
+              width: 100%;
+              text-align: left;
+              display: flex;
+              align-items: center;
+              gap: 10px;
+              padding-left: 10px;
+              border: none;
+              background: none;
+              cursor: pointer;
+            }
+
+            button span {
+              font-size: 17px;
+              font-weight: 500;
+            }
+
+            button span:first-child {
+              font-size: 26px;
+              font-weight: 500;
+              margin: 0;
+              line-height: 1;
+            }
+          }
+        }
+      }
+
+      .schedule-pickup {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+      }
+
+      .shadule-pickup-container {
+        width: 100%;
+        height: 80px;
+        display: flex;
+        align-items: start;
+        padding-left: 20px;
+        flex-direction: column;
+        padding-top: 20px;
+
+        span {
+          font-size: 20px;
+          color: #636262;
+          @include responsive.md {
+            font-size: 17px;
+          }
+        }
+
+        p {
+          color: #636262;
+          margin-top: 8px;
+          @include responsive.md {
+            font-size: 17px;
+          }
+        }
+      }
+
+      .shadule-date-container {
+        width: 100%;
+        height: auto;
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+
+        .inner-shadule-date-container {
+          width: 96%;
+          height: 110px;
+          display: flex;
+          // border: 1px solid rgb(187, 187, 187);
+          box-shadow: 1px 2px 8px #0000001a;
+          border-radius: 10px;
+          @include responsive.md {
+            flex-direction: column;
+            height: auto;
+          }
+
+          .date-container {
+            width: 50%;
+            height: 100%;
+            // background-color: red;
+            padding-left: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: center;
+
+            @include responsive.md {
+              width: 100%;
+              padding: 10px 20px;
+              height: 90%;
+            }
+
+            span {
+              font-size: 20px;
+              margin-bottom: 5px;
+              color: #636262;
+              @include responsive.md {
+                font-size: 17px;
+              }
+            }
+
+            input {
+              width: 95%;
+              height: 37px;
+              border: 1px solid hsl(0, 0%, 80%);
+              border-radius: 5px;
+              padding: 0px 15px;
+              @include responsive.md {
+                width: 100% !important;
+              }
+            }
+          }
+
+          .time-container {
+            width: 50%;
+            padding: 20px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            @include responsive.md {
+              width: 100%;
+            }
+
+            span {
+              width: 90%;
+              font-size: 20px;
+              margin-top: -3px;
+              margin-bottom: 5px;
+              color: #636262;
+              @include responsive.md {
+                font-size: 17px;
+              }
+            }
+
+            // .css-13cymwt-control {
+            //     margin-top: 2px;
+            // }
+            // .css-t3ipsp-control {
+            //     margin-top: 2px;
+            // }
+          }
+        }
+      }
+      .update-your-order-container {
+        width: 100%;
+        height: 50px;
+        // background-color: red;
+        margin-top: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        button {
+          background-color: var(--primary-color-gr);
+          width: 200px;
+          height: 90%;
+          color: white;
+          font-weight: 600;
+          border-radius: 6px;
+
+          &:hover {
+            background-color: #000000;
+          }
+        }
+
+        .loader {
+          border: 2px solid #f3f3f3; /* Light gray */
+          border-top: 2px solid #3498db; /* Blue */
+          border-radius: 50%;
+          width: 14px;
+          height: 14px;
+          animation: spin 1s linear infinite;
+          display: inline-block;
+
+          @keyframes spin {
+            0% {
+              transform: rotate(0deg);
+            }
+            100% {
+              transform: rotate(360deg);
+            }
+          }
+        }
+      }
+    }
+
+    .nav-detail-container {
+      width: 28%;
+      height: 600px;
+      background-color:white;
+      border-radius: 20px;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 8px;
+      margin-bottom: 30px;
+      @include responsive.md {
+        width: 100%;
+        margin-top: 20px;
+      }
+      @include responsive.lg {
+        width: 100%;
+        margin-top: 20px;
+      }
+
+      .device-image-container {
+        width: 100%;
+        height: 30%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 30px;
+
+        .inner-device-image-container {
+          width: 200px;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          background-color: rgb(255, 255, 255);
+          border-radius: 20px;
+          border: 1px solid black;
+
+          img {
+            position: relative !important;
+            width: auto !important;
+            height: 140px !important;
+          }
+        }
+      }
+
+      .device-name-container {
+        width: 100%;
+        height: 8%;
+        margin-top: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        span {
+          font-size: 20px;
+          color: rgb(0, 0, 0);
+          line-height: 43px;
+          border-bottom: 2px solid white;
+          @include responsive.md {
+            font-size: 17px;
+          }
+          @include responsive.lg {
+            font-size: 20 px;
+          }
+        }
+      }
+
+      .device-varient-container {
+        width: 100%;
+        height: 8%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        span {
+          font-size: 15px;
+          color: rgb(255, 255, 255);
+          padding: 5px 10px;
+          border-radius: 5px;
+          background-color: var(--primary-color-gr);
+        }
+      }
+      .Offered-Price-container {
+        width: 100%;
+        height: 22%;
+        padding: 20px 20px;
+        // background-color: red;
+        margin-top: 3px;
+        display: flex;
+        flex-direction: column;
+        span {
+          color: rgb(0, 0, 0);
+          font-size: 19px;
+          margin-bottom: 5px;
+          @include responsive.lg{
+            font-size: 30px;
+          }
+        }
+        p {
+          color: rgb(0, 0, 0);
+          font-size: 16px;
+          margin-bottom: 5px;
+          @include responsive.lg{
+            font-size: 20px;
+          }
+        }
+      }
+    }
+  }
+}

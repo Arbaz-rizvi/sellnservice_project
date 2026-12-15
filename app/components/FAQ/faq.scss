@@ -1,0 +1,33 @@
+@use "../../styles/responsive.scss";
+
+.faq-container {
+    // width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 50px;
+
+    .head {
+        font-size: 36px;
+        color: #0f4c5c;
+        font-weight: 550;
+    }
+
+    .inner-faq-container {
+        width: 70%;
+        text-align: center;
+        border-radius: 20px;
+        margin: 0px 30px 30px;
+        background-color: white;
+        text-align: center;
+
+        @media (min-width: 720px) and (max-width: 1280px) {
+            width: 80% !important;
+        }
+
+        @include responsive.md {
+            width: 90% !important;
+        }
+    }
+}

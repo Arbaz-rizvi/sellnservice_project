@@ -1,0 +1,67 @@
+@use "../../styles/responsive.scss";
+
+.user-table-container {
+    max-height: 450px; 
+    overflow-y: auto;
+    overflow-x: hidden;
+    @include responsive.md {
+        overflow-x: auto;
+    }
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 16px;
+    background-color: #fff;
+    border: none;
+}
+
+.user-table th,
+.user-table td {
+    padding: 12px 20px;
+
+
+    .reschedule-button{
+        background-color: var(--primary-color);
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: white;
+        &:hover{
+            background-color: rgb(203, 137, 15);
+        }
+    }
+
+    .details-button{
+        background-color: var(--secondary-color);
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: white;
+        &:hover{
+            background-color: #363636;
+        }
+    }
+    .action-button{
+        background-color: rgb(220, 2, 2);
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: white;
+
+        &:hover{
+            background-color: #a50000;
+        }
+    }
+}
+
+.user-table th {
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    background-color: var(--primary-color); 
+    color: white;
+    z-index: 2;
+}
+
+
+

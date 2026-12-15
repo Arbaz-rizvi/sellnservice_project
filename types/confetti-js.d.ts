@@ -1,0 +1,7 @@
+declare module "confetti-js" {
+  export default class ConfettiGenerator {
+    constructor(options: any);
+    render(): void;
+    clear(): void;
+  }
+}

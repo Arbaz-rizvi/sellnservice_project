@@ -1,0 +1,65 @@
+@use "../../styles/responsive.scss";
+.banner-slider {
+  position: absolute;
+  height: 100% !important;
+  inset: 0;
+  z-index: 2;
+
+
+
+  /* 🔥 fade-in setup */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease-in-out;
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    border-radius: 10px;
+    color: #ffffff;
+    @include responsive.md {
+      height: 34px;
+      background-color: var(--secondary-color);
+      opacity: 0.4;
+      margin-left: -8px;
+      margin-right: -8px;
+      padding: 12px 4px !important;
+    }
+  }
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 25px !important;
+    position: relative !important;
+    @include responsive.md {
+      font-size: 15px !important;
+    }
+  }
+
+  .banner-image-container {
+    position: relative;
+    height: 100% !important;
+  
+
+    margin-top: 12px;
+    .banner-image {
+      position: relative !important;
+      object-fit: cover !important;
+      transition: transform 0.8s ease-in-out; // Optional: if you add hover or scaling
+    }
+
+    @include responsive.md {
+      // height: 135px !important;
+      margin-top: 0px !important;
+    }
+    @include responsive.lg {
+      height: 370px;
+    }
+  }
+}
+
+/* Swiper automatically adds this class */
+.banner-slider.swiper-initialized {
+  opacity: 1;
+  pointer-events: auto;
+}

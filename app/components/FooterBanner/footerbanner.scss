@@ -1,0 +1,31 @@
+@use "../../styles/responsive.scss";
+.servicebanner-container {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+  @include responsive.md {
+    width: 100% !important;
+    height: 180px !important;
+    margin-top:35px !important;
+   }
+
+  .servicebanner { 
+    position: relative;
+    height: 450px;
+    background:#002e5e;
+    width: 80%;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    @include responsive.md {
+      position: absolute;
+      width: 90% !important;
+     height: 167px !important;
+    }
+     img {
+      border-radius: 10px;
+    }
+  }
+}

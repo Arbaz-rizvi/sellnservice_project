@@ -1,0 +1,148 @@
+@use "../../styles/responsive.scss";
+
+@include responsive.md {
+  .series-container {
+    justify-content: space-evenly !important;
+    .series {
+      width: 43% !important;
+    }
+  }
+}
+
+.series-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-bottom: 20px;
+  justify-content: space-around;
+  @include responsive.md {
+    margin-bottom: 5px !important;
+  }
+  .series-title {
+    margin: 0px;
+    padding: 0px;
+  }
+  .series {
+    // width: 14%;
+    margin: 8px;
+    height: 3rem;
+    background-color: white;
+    cursor: pointer;
+    display: block;
+    padding: 14px;
+    // padding-left: 55px;
+    border: 0.5px solid;
+    border-color: #cdc5c5;
+    border-radius: 20px;
+    @include responsive.md {
+      height: auto !important;
+      padding: 10px !important;
+      border-radius: 20px;
+      // width: 110px !important;
+      gap: 0px !important;
+    }
+    h6 {
+      font-weight: 400;
+      color: #a1a1a1;
+      // font-size: 14px;
+      text-align: center;
+    }
+  }
+  :hover {
+    border-color: #002e5e;
+    color: #002e5e;
+    h6 {
+      color: #002e5e;
+    }
+  }
+}
+
+  .products-container {
+  display: flex;
+  justify-content: center;
+
+  .inner-products-container {
+    width: 80%;
+    flex-wrap: wrap;
+    flex-direction: row;
+    display: flex;
+    gap: 38px;
+    justify-content: center;
+    border-bottom: 1px solid #c5c5c5;
+    padding-bottom: 40px;
+    @include responsive.md {
+      width: 90% !important;
+      gap: 19px !important;
+      margin-top: 25px;
+    }
+    @include responsive.lg{
+      gap: 24px !important;
+    }
+
+    .cards-container {
+      margin-top: 35px;
+      width: 198px;
+      height: 245px;
+      background-color: white;
+      border-radius: 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      box-shadow: 0px 0px 5px #cdcdcd;
+      @include responsive.md {
+        width: 140px !important;
+        height: 180px;
+        margin-top: 0px !important;
+      }
+
+      .cards-image-container {
+        width: 94%;
+        height: 61%;
+        background-color: white;
+        border-radius: 10px 10px 0px 0px;
+        position: relative !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-bottom: 1px solid #cbcbcb;
+
+        img {
+          width: auto !important;
+          height: 110px !important;
+          position: relative !important;
+          @include responsive.md {
+            height: 90px !important;
+          }
+        }
+      }
+      .models-container {
+        width: 94%;
+        height: 33.5%;
+        background-color: white;
+        border-radius: 0px 0px 10px 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .models-name-container {
+          width: 100%;
+          min-height: 45px;
+          background-color: rgb(245, 245, 245);
+          color: rgb(0, 0, 0);
+          text-align: center;
+          font-weight: 400;
+          justify-content: center;
+          display: flex;
+          align-items: center;
+          font-size: 14px;
+          box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+          @include responsive.md {
+            min-height: 34px;
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+}

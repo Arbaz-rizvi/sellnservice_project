@@ -1,0 +1,151 @@
+.next-button-container {
+
+  @include responsive.md {
+    position: fixed;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    width: auto;
+    height: 56px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+    background: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
+    border-radius: 22px;
+
+    box-shadow:
+      0 4px 20px rgba(0, 0, 0, 0.08),
+      0 1px 4px rgba(0, 0, 0, 0.06);
+
+    z-index: 1000;
+  }
+
+  &.show-mobile {
+    @include responsive.md {
+      display: block;
+    }
+  }
+
+  .inner-next-button-container {
+    width: 100%;
+    padding: 0 20px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    button {
+      width: 180px;
+      height: 48px;
+
+      border: none;
+      border-radius: 24px;
+
+      background: var(--sec-color);
+      color: #fff;
+
+      font-size: 18px;
+      font-weight: 600;
+
+      cursor: pointer;
+      transition: all 0.2s ease;
+
+      &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+      }
+
+      .loader {
+        width: 20px;
+        height: 20px;
+        border: 3px solid #fff;
+        border-top-color: transparent;
+        border-radius: 50%;
+        display: inline-block;
+        animation: spin 0.8s linear infinite;
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+.next-button-container {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+
+    @include responsive.md {
+      background-color: #ffffff;
+      box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      z-index: 1000;
+      display: none;
+    }
+
+    &.show-mobile {
+      @include responsive.md {
+        display: block;
+      }
+    }
+
+    .inner-next-button-container {
+      width: 80%;
+      height: 100%;
+      display: flex;
+      justify-content: end;
+      align-items: center;
+
+      @include responsive.md {
+        width: 90%;
+      }
+
+      button {
+        background-color: var(--sec-color);
+        width: 300px;
+        height: 50px;
+        border-radius: 20px;
+        color: white;
+        font-weight: 600;
+        font-size: 20px;
+        margin-right: 50px;
+
+        &:disabled {
+          background-color: var(--sec-color);
+          cursor: not-allowed;
+          opacity: 0.7;
+        }
+
+        @include responsive.md {
+          margin-right: 0px;
+          height: 40px;
+          width: 150px;
+          font-size: 16px;
+        }
+
+        .loader {
+          width: 22px;
+          height: 22px;
+          border: 3px solid white;
+          border-top: 3px solid transparent;
+          border-radius: 50%;
+          display: inline-block;
+          animation: spin 0.8s linear infinite;
+        }
+      }
+    }
+  }

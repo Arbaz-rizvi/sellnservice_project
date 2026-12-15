@@ -1,0 +1,230 @@
+@use "../../styles/responsive.scss";
+
+.location-custom-dialog {
+  top: 25px;
+  min-width: 900px !important;
+  max-height: 87% !important  ;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+
+  @include responsive.md {
+    min-width: 95% !important;
+    max-width: 95% !important;
+    max-height: 70% !important;
+    top: 1px;
+  }
+
+ .close-modal-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 9999;
+
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  font-size: 22px;
+  cursor: pointer;
+
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;       
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.close-modal-btn:hover {
+  background: #394B38;      
+  color: #fff;
+  border-color: #394B38;
+  box-shadow: 0 4px 10px rgba(57, 75, 56, 0.4);
+}
+
+
+  .select-locaton-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    @include responsive.md {
+      margin-top: 10px;
+    }
+
+    .inner-select-locaton-container {
+      width: 90%;
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 20px;
+
+      @include responsive.md {
+        width: 100% !important;
+        padding: 0px 10px !important;
+        margin-bottom: 20px !important;
+        background-color: transparent !important;
+      }
+
+      .location-header {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+
+        span {
+          font-size: 23px;
+          border-bottom: 1px solid #efaf43;
+          color: var(--primary-color-gr);
+          @include responsive.md {
+            font-size: 15px !important;
+          }
+        }
+      }
+
+      .location-body {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        gap: 26px;
+        max-height: 400px;
+        overflow-y: auto;
+        scrollbar-width: thin; 
+        scrollbar-color: #e6e6e6 #f0f0f0;
+
+
+
+        @include responsive.md {
+          gap: 15px !important;
+          max-height: 450px;
+        }
+
+        &:hover {
+          cursor: pointer;
+        }
+
+        .cities-container {
+          width: 17%;
+          height: 140px;
+          background-color: white;
+          border-radius: 10px;
+          box-shadow: 0px 0px 7px #c6c6c6;
+          @include responsive.md {
+            width: 95px !important;
+            height: 120px !important;
+            border-radius: 7px;
+          }
+            @include responsive.lg{
+          width: 175px;
+          height: 180px;
+        }
+
+          .image-container {
+            width: 100%;
+            height: 70%;
+            border-bottom: 2px solid rgb(190, 190, 190);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            img {
+              position: relative !important;
+              width: 80px !important;
+              height: 80px !important;
+              @include responsive.md {
+                width: 60px !important;
+                height: 60px !important;
+              }
+            }
+          }
+
+          .phone-brand-container {
+            width: 100%;
+            height: 30%;
+            display: flex;
+            justify-content: center;
+            align-items: last baseline;
+
+            .brand-name-container {
+              width: 100%;
+              height: 82%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              background-color: var(--primary-color-gr);
+              border: 3px solid white;
+              border-radius: 0px 0px 10px 10px;
+              @include responsive.md {
+                border-radius: 0px 0px 7px 7px;
+                height: 90%;
+              }
+
+              span {
+                font-size: 15px;
+                font-weight: 500;
+                color: rgb(255, 255, 255);
+                @include responsive.md {
+                  font-size: 13px !important;
+                }
+              }
+            }
+          }
+        }
+        .selected {
+          background-color: #f1f1f1;
+        }
+      }
+    }
+
+    .city-is-not-mentioned {
+      width: 70%;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      @include responsive.md {
+        width: 90% !important;
+      }
+
+      span {
+        color: rgb(0, 0, 0);
+        @include responsive.md {
+          font-size: 13px !important;
+        }
+      }
+    }
+
+    .continue-button-container {
+      width: 70%;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      @include responsive.md {
+        margin-top: 20px !important;
+      }
+
+      button {
+        background-color: #008080;
+        color: white;
+        width: 120px;
+        height: 40px;
+        border-radius: 10px;
+      }
+      .enabled {
+        background-color: #008080;
+      }
+      .disabled {
+        background-color: #d2d2d2;
+      }
+    }
+  }
+}

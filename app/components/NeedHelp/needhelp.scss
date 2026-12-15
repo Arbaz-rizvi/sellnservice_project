@@ -1,0 +1,74 @@
+@use "../../styles/responsive.scss";
+
+.need-help {
+  background: #0f4c5c;
+  border-radius: 20px;
+  padding: 24px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+  }
+
+  @include responsive.md {
+    padding: 20px;
+    border-radius: 16px;
+  }
+}
+
+.need-help-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  color: white;
+
+  @include responsive.md {
+    font-size: 16px;
+  }
+}
+
+.need-help-text {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 20px 0;
+  line-height: 1.5;
+
+  @include responsive.md {
+    font-size: 12px;
+  }
+}
+
+.contact-support-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  color: #0f4c5c;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+  border: none;
+
+  &:hover {
+    background: #f8fafc;
+    color: var(--sec-color);
+  }
+
+  @include responsive.md {
+    padding: 10px 20px;
+    font-size: 12px;
+  }
+}

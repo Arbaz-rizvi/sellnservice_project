@@ -1,0 +1,403 @@
+@use "../../styles/responsive.scss";
+
+// ============================================
+// ANIMATION KEYFRAMES
+// ============================================
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+// ============================================
+// SERVICE CONTAINER
+// ============================================
+.service-container {
+  width: 80%;
+  margin: auto;
+  height: calc(100vh - 106px);
+  min-height: 500px;
+  max-height: 700px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  padding: 0 15px 20px;
+  overflow: hidden;
+
+  @media (min-width: 720px) and ((max-width: 1180px)) {
+    width: 90%;
+    // height: auto;
+    // min-height: auto;
+    max-height: 550px;
+    padding: 0 20px 20px 20px;
+    flex-direction: column; // ✅ mobile stack
+    box-shadow: none;
+  }
+
+  @include responsive.md {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    max-height: none;
+    padding: 0 16px 8px 16px;
+    flex-direction: column; // ✅ mobile stack
+    box-shadow: none;
+  }
+
+  @include responsive.sm {
+    padding: 0 16px 4px 16px;
+  }
+
+  // ============================================
+  // MOBILE SEARCH (NEW)
+  // ============================================
+  .mobile-search {
+    display: none;
+
+    @media (min-width: 720px) and ((max-width: 1180px)) {
+      // display: block;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      width: 100%;
+
+      background-color: var(--seconaday-color-gr);
+    }
+
+    @include responsive.md {
+      display: block;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      width: 100%;
+
+      background-color: var(--seconaday-color-gr);
+    }
+  }
+
+  .desktop-search {
+    @media (min-width: 720px) and ((max-width: 1180px)) {
+      display: none;
+    }
+
+    @include responsive.md {
+      display: none;
+    }
+  }
+
+  // ============================================
+  // BANNER
+  // ============================================
+  .background-banner-slider {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+
+    @media (min-width: 720px) and ((max-width: 1180px)) {
+      position: relative !important; // ✅ FIX overlap
+      height: 350px;
+      margin-top: 10px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    @include responsive.md {
+      position: relative !important; // ✅ FIX overlap
+      height: 180px;
+      margin-top: 10px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .bbk-background-swiper {
+      width: 100%;
+      height: 100%;
+
+      .swiper-wrapper {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      .swiper-slide {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-pagination {
+        bottom: 20px;
+
+        .swiper-pagination-bullet {
+          background: rgba(255, 255, 255, 0.7);
+
+          &-active {
+            background: #0a3d3d;
+          }
+        }
+      }
+
+      .swiper-button-prev,
+      .swiper-button-next {
+        color: #0a3d3d;
+        width: 50px;
+        height: 50px;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 50%;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+        &::after {
+          font-size: 20px;
+          font-weight: bold;
+        }
+
+        &:hover {
+          background: white;
+        }
+
+        @include responsive.md {
+          display: none;
+
+          width: 40px;
+          height: 40px;
+
+          &::after {
+            font-size: 16px;
+          }
+        }
+      }
+
+      .swiper-button-prev {
+        left: 20px;
+      }
+
+      .swiper-button-next {
+        right: 20px;
+      }
+    }
+
+    .banner-bg-image-wrapper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+
+      img {
+        width: 100%;
+        height: auto !important;
+
+        @include responsive.md {
+          width: 100%;
+          height: 100% !important;
+        }
+
+        @media (min-width: 769px) and ((max-width: 852px)) {
+          height: 100% !important;
+
+        }
+
+      }
+
+      .desktop-banner {
+        display: block;
+      }
+
+      .mobile-banner {
+        display: none;
+      }
+
+      @media (min-width: 720px) and ((max-width: 1180px)) {
+        .desktop-banner {
+          display: none;
+        }
+
+        .mobile-banner {
+          display: block;
+        }
+      }
+
+      @media (max-width: 767px) {
+        .desktop-banner {
+          display: none;
+        }
+
+        .mobile-banner {
+          display: block;
+        }
+      }
+
+      .banner-bg-image {
+        object-fit: cover;
+        object-position: top center;
+      }
+    }
+
+    // ============================================
+    // OVERLAY
+    // ============================================
+    .banner-overlay {
+      position: absolute;
+      inset: 0;
+      // background: linear-gradient(
+      //   90deg,
+      //   rgb(248, 249, 251) 0%,
+      //   rgba(248, 249, 251, 0.948) 60%,
+      //   rgba(243, 243, 243, 0.276) 70%,
+      //   rgba(248, 249, 251, 0) 100%
+      // );
+      z-index: 1;
+      pointer-events: none;
+
+      @include responsive.md {
+        display: none;
+      }
+    }
+  }
+
+  // ============================================
+  // CONTENT
+  // ============================================
+  .service-content {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    // padding-left: 20px;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    // overflow: visible !important;
+
+    &.animate-in {
+
+      .badge,
+      .main-title,
+      .subtitle,
+      .search-container {
+        animation: fadeInUp 0.6s ease-out both;
+      }
+
+      .badge {
+        animation-delay: 0.2s;
+      }
+
+      .main-title {
+        animation-delay: 0.3s;
+      }
+
+      .main-title.accent {
+        animation-delay: 0.4s;
+      }
+
+      .subtitle {
+        animation-delay: 0.5s;
+      }
+    }
+
+    @media (min-width: 720px) and ((max-width: 1180px)) {
+      width: 100%;
+      align-items: center;
+      text-align: center;
+      padding-left: 0;
+      // padding-top: 20px;
+      margin-top: 10px;
+    }
+
+    @include responsive.md {
+      width: 100%;
+      align-items: center;
+      text-align: center;
+      padding-left: 0;
+      margin-top: 10px;
+    }
+
+    .main-title {
+      color: #003345;
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+
+      span {
+        color: var(--sec-color);
+        font-style: italic;
+      }
+
+      @media (min-width: 720px) and ((max-width: 1180px)) {
+        display: none;
+      }
+
+      @include responsive.md {
+        font-size: 28px;
+        display: none;
+      }
+    }
+
+    .subtitle {
+      font-size: 16px;
+      margin-top: 12px;
+      color: #64748b;
+
+      @media (min-width: 720px) and ((max-width: 1180px)) {
+        display: none;
+      }
+
+      @include responsive.md {
+        font-size: 13px;
+        display: none;
+      }
+    }
+  }
+}
+
+// ============================================
+// ANIMATION
+// ============================================
+.service-content>* {
+  opacity: 0;
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.service-content.animate-in>*:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.service-content.animate-in>*:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.service-content.animate-in>*:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.service-content.animate-in>*:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.service-content.animate-in>*:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+.service-content.animate-in>*:nth-child(6) {
+  animation-delay: 0.6s;
+}

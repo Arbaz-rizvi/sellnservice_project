@@ -1,0 +1,261 @@
+@use "../../styles/responsive.scss";
+
+
+.user-last-order-container {
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+
+    @include responsive.md {
+        flex-direction: column !important;
+    }
+
+    .recent-order-container {
+        width: 55%;
+        height: 210px;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        display: flex;
+
+        @include responsive.md {
+            width: 100%;
+            height: auto !important;
+            flex-direction: column !important;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .product-image-container {
+            width: 180px;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+
+            @include responsive.md {
+                height: 100px;
+            }
+
+            img {
+                width: 100%;
+                height: auto;
+                object-fit: contain;
+            }
+        }
+
+        .recent-order-details-container {
+            width: 63%;
+            height: 100%;
+
+            @include responsive.md {
+                width: 100%;
+                margin-top: 10px;
+                display: flex;
+                flex-direction: column;
+            }
+
+            // background-color: blue;
+            .detail-header-text-container {
+                display: flex;
+                width: 100%;
+                justify-content: space-between;
+                align-items: center;
+
+                @include responsive.md {
+                    flex-direction: column;
+                    // align-items: center;
+                    gap: 10px;
+                }
+
+                p {
+                    color: rgb(1, 83, 1);
+                    font-weight: 600;
+                    background-color: #E2FBE9;
+                    padding: 5px;
+                    width: 140px;
+                    font-size: 11px;
+                    display: flex;
+                    justify-content: center;
+                    letter-spacing: 0.5px;
+                    align-items: center;
+                    border-radius: 20px;
+
+
+                }
+
+                span {
+                    font-size: 13px;
+                    color: #989898;
+                }
+
+            }
+
+            h3 {
+                font-size: 20px;
+                margin-top: 10px;
+                font-weight: 600;
+
+                @include responsive.md {
+                    text-align: center;
+                }
+            }
+
+            h4 {
+                margin-top: 10px;
+                font-size: 13px;
+                color: #989898;
+
+                @include responsive.md {
+                    text-align: center;
+                }
+            }
+
+            p {
+                font-size: 13px;
+                color: blue;
+                font-weight: 600;
+
+                @include responsive.md {
+                    text-align: center;
+                }
+            }
+
+            button {
+                padding: 8px 15px;
+                background-color: #f3f4f6;
+                color: #374151;
+                margin-top: 10px;
+                font-size: 13px;
+                border-radius: 10px;
+                font-weight: 600;
+                letter-spacing: 0.5;
+
+                @include responsive.md {
+                    text-align: center;
+                }
+            }
+
+        }
+
+    }
+
+    .life-cycle-value-container {
+        width: 30%;
+        height: 210px;
+        background-color: #0f4c5c;
+        border-radius: 20px;
+        box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+
+        @include responsive.md {
+            width: 100%;
+            margin-top: 20px;
+            height: 210px;
+        }
+
+
+        p {
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        span {
+            color: rgb(213, 213, 213);
+            font-size: 12px;
+        }
+
+        h3 {
+            font-size: 30px;
+            color: white;
+            margin-top: 10px;
+            font-weight: 600;
+
+        }
+
+        button {
+            width: 100%;
+            color: white;
+            // background-color: #405459;
+            margin-top: 10px;
+            padding: 5px;
+            border-radius: 10px;
+            font-size: 14px;
+            border: 1px solid var(--sec-color);
+
+            &:hover {
+                background-color: var(--sec-color);
+            }
+        }
+
+    }
+
+}
+
+.recent-order-conttainer {
+    width: 100%;
+    background-color: white;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+
+    h2 {
+        font-size: 20px;
+        font-weight: 600;
+        @include responsive.md {
+            text-align: center;
+        }
+    }
+
+    .sell-and-repair-button {
+        width: 100%;
+        margin-top: 10px;
+        display: flex;
+        gap: 20px;
+
+        @include responsive.md {
+            justify-content: center;
+        }
+
+
+        button {
+            width: 150px;
+            height: 42px;
+            border-radius: 10px;
+            box-shadow: -1px 1px 2px rgba(0, 0, 0, 0.1);
+            font-size: 14px;
+
+            &:hover {
+                background-color: #0f4c5c;
+                color: white;
+            }
+
+            // &:first-child {
+            //     background-color: #0f4c5c;
+            //     color: white;
+            // }
+
+            .icon {
+                margin-right: 5px;
+            }
+        }
+
+        .active {
+            background-color: #0f4c5c;
+            color: white;
+        }
+
+    }
+
+    .recent-order {
+        width: 100%;
+        // height: 250px;
+        // background-color: red;
+        margin-top: 20px;
+    }
+}

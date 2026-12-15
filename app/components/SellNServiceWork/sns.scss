@@ -1,0 +1,116 @@
+@use "../../styles/responsive.scss";
+.sns-container {
+  position: relative;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0px;
+  flex-direction: column;
+
+  @include responsive.md {
+    padding: 0px;
+  }
+
+  .sns-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    @include responsive.md {
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 20px;
+    }
+    @include responsive.lg {
+      gap: 10px 30px !important;
+    }
+
+    .parent {
+      width: 380px;
+      padding: 10px;
+      perspective: 10000px;
+      @include responsive.lg{
+        width: 345px !important;
+      }
+    }
+
+    .card {
+      border-radius: 20px;
+      padding-top: 50px;
+      // border: 3px solid rgb(255, 255, 255);
+      transform-style: preserve-3d;
+      background-size: 60px 60px;
+      background-position: 0 0, 0 0;
+      width: 100%;
+      // box-shadow: rgba(142, 142, 142, 0.3) 0px 30px 30px -10px;
+      @include responsive.md {
+        padding-top: 0px;
+      }
+    }
+
+    .content-box {
+      background-color: white;
+      transition: all 0.5s ease-in-out;
+      height: 200px;
+      padding: 60px 25px 55px 25px;
+      transform-style: preserve-3d;
+      border-radius: 20px;
+      box-shadow: 2px 2px 10px #c7c7c7;
+    }
+
+    .content-box .card-title {
+      display: inline-block;
+      color: rgb(0, 0, 0);
+      font-size: 25px;
+      font-weight: 900;
+    }
+
+    .content-box .card-content {
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .content-box .see-more {
+      cursor: pointer;
+      margin-top: 1rem;
+      display: inline-block;
+      font-weight: 900;
+      font-size: 9px;
+      text-transform: uppercase;
+      background: white;
+      padding: 0.5rem 0.7rem;
+    }
+
+    .date-box {
+      position: absolute;
+      top: 30px;
+      left: 25;
+      height: 75px;
+      width: 75px;
+      background: white;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      img {
+        width: 60px !important;
+        height: 60px !important;
+        margin: 7%;
+      }
+      @include responsive.md {
+        top: -20px;
+        left: 15;
+      }
+    }
+
+    .date-box span {
+      display: block;
+      text-align: center;
+    }
+  }
+}

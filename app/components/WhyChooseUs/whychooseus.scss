@@ -1,0 +1,86 @@
+@use "../../styles/responsive.scss";
+
+.whychooseus-container {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 40px;
+
+  .chooseus {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    @include responsive.md {
+      width: 90% !important;
+    }
+
+    .choose-content {
+      text-align: center;
+      color: #5f5f5f;
+
+      @include responsive.md {
+        margin-bottom: 60px !important;
+      }
+    }
+
+    .choose-container {
+      width: 100%;
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+
+      @include responsive.md {
+        gap: 20px !important ;
+      }
+      @include responsive.lg {
+        gap: 20px !important ;
+      }
+
+      .card {
+        position: relative;
+        width: 300px;
+        height: 164px;
+        border: 4px solid var(--primary-color-gr);
+        background-color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 12px;
+        border-radius: 8px;
+        @include responsive.md {
+          width: 350px !important;
+        }
+        span {
+          font-size: 15px;
+          margin-left: 10px;
+        }
+        & {
+          cursor: pointer;
+          color: rgb(0, 0, 0);
+        }
+      }
+      .heading1 {
+        font-size: 20px;
+        text-transform: capitalize;
+        font-weight: 700;
+        margin-bottom: 14px;
+        margin-top: -10px;
+        display: flex;
+        justify-content: center;
+        @include responsive.md {
+          margin-top: 0px !important;
+        }
+        p {
+          padding: 0px;
+          margin-bottom: -10px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,194 @@
+@use "../../styles/responsive.scss";
+
+.delete-custom-dialog {
+  min-width: 600px !important;
+  max-width: 90% !important;
+  height: 380px !important;
+  max-height: 95%;
+  // background-image: url('/images/profile-image.webp');
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  border: 8px solid #0f4c5c;
+
+  // background-color: red;
+  @include responsive.md {
+    min-width: 100px !important;
+    height: 420px !important;
+
+  }
+
+  .login-title-container {
+    width: 85%;
+    margin-left: 40px;
+    display: flex;
+    flex-direction: column;
+
+    @include responsive.md {
+      margin-left: 0px !important;
+      width: 100%;
+      padding: 0px !important;
+    }
+
+    textarea {
+      background-color: rgb(238, 238, 238);
+      border: 1px solid rgb(137, 137, 137);
+      border-radius: 10px;
+      width: 100%;
+      height: 80px;
+      padding: 5px 15px;
+      color: black;
+
+      .error-textarea {
+        border: 1px solid #f5222d;
+        border-radius: 5px;
+      }
+    }
+
+    .error-textarea {
+      border: 1px solid #f5222d;
+      border-radius: 5px;
+    }
+
+    .delete-btn {
+      background-color: rgb(190, 0, 0);
+      margin-top: 10px;
+
+      @include responsive.md {
+        width: 100% !important;
+        padding: 15px !important;
+        font-size: 13px !important;
+        // margin-top: 7px !important;
+      }
+
+      .loader {
+        border: 2px solid #f3f3f3;
+        /* Light gray */
+        border-top: 2px solid #3498db;
+        /* Blue */
+        border-radius: 50%;
+        width: 14px;
+        height: 14px;
+        animation: spin 1s linear infinite;
+        display: inline-block;
+
+        @keyframes spin {
+          0% {
+            transform: rotate(0deg);
+          }
+
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+      }
+
+      span {
+        color: white;
+        font-size: 13px;
+      }
+    }
+
+    span {
+      font-size: 20px;
+      color: black;
+      font-weight: 600;
+      // margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 16px;
+      margin-bottom: 12px;
+
+      @include responsive.md {
+        font-weight: 700 !important;
+        font-size: 14px !important;
+        padding-top: 8px !important;
+      }
+    }
+
+    .sign-up-container {
+      width: 120px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      :hover {
+        cursor: pointer;
+      }
+    }
+
+    .selected-contianer {
+      border-bottom: 1.5px solid #008080;
+
+      span {
+        font-size: 16px;
+        font-weight: 500;
+        color: #008080;
+      }
+    }
+
+    .otp-container {
+      width: 140px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      :hover {
+        cursor: pointer;
+      }
+    }
+  }
+
+  .dialog-body-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+
+    // margin-bottom: -25px;
+    @include responsive.md {
+      justify-content: center;
+      height: auto;
+    }
+
+    // background-color: red;
+  }
+
+  .footer-containe {
+    .delete-button-container {
+      width: 50%;
+      height: 100%;
+    }
+
+    .close-btn {
+      background-color: var(--sec-color);
+      border-radius: 10px;
+      font-size: 12px;
+      width: 100px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white !important;
+      span{
+        color: white !important;
+        @include responsive.md {
+        color: var(--sec-color) !important;        }
+      }
+
+      @include responsive.md {
+        background-color: white;
+        border: 1px solid var(--sec-color);
+        font-size: 13px !important;
+        // margin-top: 7px !important;
+      }
+
+
+    }
+  }
+}

@@ -1,0 +1,43 @@
+@use "../../styles/responsive.scss";
+.feedback {
+  height: 50px;
+  background-color: #000000;
+  border-radius: 10px 0px 0px 10px;
+  color: white;
+  font-size: 22px;
+  z-index: 10000;
+  position: fixed;
+  right: 1px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  transition: width 0.3s ease;
+  padding: 0 10px;
+  width: 40px;
+  @include responsive.md {
+    right: 0.1px;
+  }
+  span{
+    font-size: 18px;
+  }
+}
+.feedback:hover {
+  width: 130px;
+  @include responsive.md {
+    width: 40px;
+  }
+}
+.icon-design {
+  flex-shrink: 0;
+}
+.feedback-text {
+  opacity: 0;
+  margin-left: 10px;
+  white-space: nowrap;
+  transition: opacity 0.3s ease;
+}
+.feedback:hover .feedback-text {
+  opacity: 1;
+}

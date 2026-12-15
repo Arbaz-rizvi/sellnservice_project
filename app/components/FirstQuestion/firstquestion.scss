@@ -1,0 +1,97 @@
+@use "../../styles/responsive.scss";
+
+.inner-body-container {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  border-radius: 20px;
+
+  .inner-body-header {
+    width: 100%;
+    height: 10%;
+    background-color: var(--primary-color-gr);
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include responsive.md {
+      text-align: center !important;
+      border-radius: 15px 15px 0px 0px;
+    }
+    @include responsive.lg{
+      height: 65px !important;
+    }
+
+    span {
+      font-size: 23px;
+      color: white;
+
+      @include responsive.md {
+        font-size: 16px !important;
+        padding: 15px 5px !important;
+      }
+    }
+  }
+
+  .body-image-container {
+    width: 100%;
+    height: 90%;
+    min-height: 510px;
+    border-radius: 0px 0px 20px 20px;
+    background-color: white;
+    @include responsive.md {
+      min-height: 370px !important;
+    }
+
+    .button-continer {
+      width: 100%;
+      height: 15%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+
+      @include responsive.md {
+        margin-top: 10px !important;
+      }
+      @include responsive.lg{
+        height: 80px !important;
+      }
+
+      button {
+        background-color: var(--primary-color);
+        width: 120px;
+        height: 40px;
+        border-radius: 6px;
+        color: white;
+        @include responsive.md {
+          width: 100px !important;
+          height: 35px !important;
+          font-size: 14px !important;
+        }
+      }
+    }
+
+    .image-continer {
+      width: 100%;
+      height: 85%;
+      border-radius: 0px 0px 20px 20px;
+      display: flex;
+      justify-content: center;
+      //  padding-bottom: 0px;
+      @include responsive.md {
+        margin-top: 10px !important;
+      }
+
+      img {
+        position: relative !important;
+        width: auto !important;
+        height: 380px !important;
+        @include responsive.md{
+          height: 250px !important;
+        }
+      }
+    }
+  }
+}

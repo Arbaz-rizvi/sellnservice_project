@@ -1,0 +1,265 @@
+@use "../../styles/responsive.scss";
+
+.order-detail-container {
+  width: 100%;
+  // background: #f8f9fa;
+
+  .inner-order-detail-container {
+    display: flex;
+    justify-content: center;
+    // align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+
+    @media (min-width: 720px) and (max-width: 1280px) {
+      padding-bottom: 0px !important;
+    }
+
+    @include responsive.md {
+      flex-direction: column;
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .product-images-section {
+      flex: 1;
+      max-width: 500px;
+
+      @include responsive.md {
+        max-width: 100%;
+      }
+
+      .image-container {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1;
+        background: #fff;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        overflow: hidden;
+        padding: 30px;
+        padding-top: 5%;
+
+        @include responsive.md {
+          max-width: 225px;
+          margin: 0 auto 20px;
+          margin-bottom: 0 !important;
+          padding-top: 0px;
+        }
+
+  
+      }
+
+      .image-container img {
+        width: 80% !important;
+        height: 65% !important;
+        margin: 10% !important;
+        object-fit: contain;
+
+        @media (min-width: 780px) and (max-width: 1280px) {
+          position: absolute;
+          height: 66.7% !important;
+          margin: 0% !important;
+          left: 77 !important;
+        }
+
+        @include responsive.md {
+              width: 100% !important;
+              margin: 0px !important;
+          height: 80% !important;
+          // margin-bottom: 0 !important;
+          margin-top: 30px !important;
+        }
+      }
+    }
+
+    .details-container {
+      flex: 1;
+      max-width: 500px;
+      padding-top: 95px;
+
+      @media (min-width: 720px) and (max-width: 1280px) {
+        padding-top: 0px !important;
+      }
+
+      @include responsive.md {
+        max-width: 100%;
+
+        padding: 0;
+      }
+
+      .inner-details-continer {
+        width: 80%;
+        height: 69%;
+
+        @include responsive.md {
+          width: 90% !important;
+          margin: 0 auto;
+        }
+
+        @include responsive.lg {
+          width: 90% !important;
+        }
+
+        .name-container {
+          width: 100%;
+          margin-bottom: 10px;
+
+          @include responsive.md {
+            margin: 0;
+            text-align: center;
+          }
+
+          span {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--sec-color);
+            margin-bottom: 8px;
+            line-height: 1.2;
+
+            @include responsive.md {
+              color: var(--sec-color);
+              font-size: 20px;
+              border: none !important;
+            }
+          }
+        }
+
+        .selected-varient-container {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+
+          @include responsive.md {
+            margin-top: 7px !important;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+          }
+
+          p {
+            font-size: 14px;
+            color: #666;
+          }
+
+          .selected-varient {
+            width: 110px;
+            height: 40px;
+            background-color: var(--sec-color);
+            border-radius: 10px;
+            margin-top: 6px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            @include responsive.md {
+              width: 100px !important;
+              height: 35px !important;
+            }
+
+            p {
+              font-size: 13px;
+              color: white;
+              font-weight: 600;
+
+              @include responsive.md {
+                font-size: 12px;
+              }
+            }
+          }
+        }
+
+        .price-container {
+          width: 100%;
+          height: 20%;
+          display: flex;
+          align-items: center;
+          justify-content: start;
+          margin-top: 10px;
+
+          @include responsive.md {
+            width: 100% !important;
+            height: 25% !important;
+            justify-content: center;
+          }
+
+          @include responsive.lg {
+            width: 100% !important;
+          }
+
+          span {
+            font-size: 30px;
+            font-weight: 600;
+            color: black;
+
+            @include responsive.md {
+              font-size: 25px;
+            }
+          }
+        }
+
+        .exact-value-container {
+          width: 70%;
+          height: 26%;
+
+          // margin-top: 2%;
+          @include responsive.md {
+            width: 100%;
+            text-align: center;
+          }
+
+          p {
+            font-size: 14px;
+            color: #666;
+            font-weight: 500;
+          }
+
+          .exact-value-button {
+            width: 60%;
+            height: 40px;
+            margin-top: 6px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            @include responsive.md {
+              width: 100% !important;
+              height: 45px !important;
+              margin-bottom: 20px !important;
+            }
+
+            @include responsive.lg {
+              width: 80%;
+              margin-bottom: 20px !important;
+            }
+
+            button {
+              color: white;
+              font-size: 14px;
+              background-color: #0f4c5c;
+              width: 100%;
+              font-weight: 600;
+              height: 100%;
+              border-radius: 10px;
+              margin-top: 10px;
+
+              @include responsive.md {
+                font-size: 17px;
+              }
+            }
+
+            button:hover {
+              background-color: var(--sec-color);
+            }
+          }
+        }
+      }
+    }
+  }
+}

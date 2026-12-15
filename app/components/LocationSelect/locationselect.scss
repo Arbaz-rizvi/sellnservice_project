@@ -1,0 +1,9 @@
+@use "../../styles/responsive.scss";
+
+.location-select-text {
+  margin-top: 7px !important;
+
+  @include responsive.lg {
+    display: none !important;
+  }
+}

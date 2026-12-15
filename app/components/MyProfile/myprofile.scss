@@ -1,0 +1,125 @@
+@use "../../styles/responsive.scss";
+
+.my-profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+
+  .inner-my-profile-container {
+    width: 80%;
+    display: flex;
+    gap: 2%;
+    margin-top: 20px;
+
+    @media (min-width: 720px) and (max-width: 1280px) {
+      flex-direction: column !important;
+    }
+
+    @include responsive.md {
+      width: 90% !important;
+      flex-direction: column !important;
+    }
+
+    .my-profile-navigation {
+      width: 23%;
+
+      @media (min-width: 720px) and (max-width: 1280px) {
+        width: 100% !important;
+      }
+
+      @include responsive.md {
+        width: 100% !important;
+      }
+    }
+
+    .my-profile-Body {
+      width: 75%;
+
+      @media (min-width: 720px) and (max-width: 1280px) {
+        width: 100% !important;
+      }
+
+      .dashboard-container {
+        width: 100%;
+        height: 120px;
+        background-color: white;
+        padding: 20px;
+        border-radius: 20px;
+        display: flex;
+        box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+
+        @include responsive.md {
+          height: auto;
+          flex-direction: column;
+        }
+
+        .dashboard-text-container {
+          width: 80%;
+          height: 100%;
+
+          @media (min-width: 720px) and (max-width: 1280px) {
+            width: 77% !important;
+          }
+
+          @include responsive.md {
+            text-align: center;
+            width: 100%;
+          }
+
+          h3 {
+            font-size: 26px;
+            font-weight: 600;
+
+            @include responsive.md {
+              font-size: 22px;
+              width: 100%;
+            }
+          }
+
+          p {
+            color: gray;
+            font-size: 14px;
+
+            @include responsive.md {
+              font-size: 12px;
+            }
+          }
+        }
+
+        .button-container {
+          width: 20%;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+          @include responsive.md {
+            width: 100%;
+            margin-top: 10px;
+          }
+
+          button {
+            font-size: 14px;
+            color: white;
+            font-weight: 600;
+            border-radius: 10px;
+            width: 160px;
+            height: 45px;
+            background-color: #0f4c5c;
+
+            @include responsive.md {
+              height: 40px;
+              width: 150px;
+              font-size: 13px;
+            }
+          }
+        }
+      }
+
+      @include responsive.md {
+        width: 100% !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,892 @@
+@use "../../styles/responsive.scss";
+
+.customer-order-detail-container {
+  width: 100%;
+  margin-top: 55px;
+  margin-bottom: 30px;
+
+  @media (min-width: 720px) and (max-width: 1280px) {
+    margin-top: 40px !important;
+  }
+
+  @include responsive.md{
+    margin-top: 30px;
+  }
+
+  .inner-customer-order-detail-container {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    gap: 5%;
+
+    @media (min-width: 720px) and (max-width: 1280px) {
+      flex-direction: column !important;
+    }
+
+    @include responsive.md {
+      flex-direction: column;
+      width: 90% !important;
+    }
+
+    .customer-order-body-container {
+      width: 60%;
+
+      @media (min-width: 720px) and (max-width: 1280px) {
+        width: 100% !important;
+      }
+
+      @include responsive.md {
+        width: 100% !important;
+        height: auto !important;
+      }
+
+      .address-container {
+        width: 100%;
+        background-color: #f2f4f6;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 30px 40px;
+        gap: 10px;
+        border: 1px solid #edeef0;
+
+        @include responsive.md {
+          padding: 20px;
+        }
+
+        .pickup-address-container {
+          width: 100%;
+          height: 20%;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+
+          h3 {
+            font-weight: 550;
+            font-size: 16px;
+
+            @include responsive.md {
+              font-size: 14px;
+            }
+
+            .location-icon {
+              margin-right: 2px;
+            }
+          }
+
+          p {
+            font-weight: 600;
+            color: #0095ac;
+
+            @include responsive.md {
+              font-size: 14px;
+            }
+          }
+        }
+
+        .address-box {
+          width: 100%;
+          display: flex;
+          background-color: rgb(255, 255, 255);
+          border: 2px solid #0095ac;
+          border-radius: 20px;
+          padding: 20px;
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+
+          @include responsive.md {
+            height: auto !important;
+          }
+
+          .view-all-btn {
+            margin-top: 30px;
+            padding: 8px 20px;
+            border: none;
+            background: #0095ac;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+
+            @include responsive.md {
+            margin-top: 20px;
+            }
+          }
+          }
+
+          .address-wrapper {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: 1px solid #e6e8e9;
+            margin-top: 15px;
+
+            &:hover {
+              background-color: rgb(245, 245, 245);
+            }
+
+            &.selected {
+              background-color: rgb(245, 245, 245);
+              border: 2px solid #0095ac;
+            }
+          }
+
+          .address {
+            width: 90%;
+            height: 100%;
+
+            .address-icon {
+              font-size: 14px;
+              margin-right: 8px;
+              color: #0095ac;
+            }
+
+            p {
+              font-size: 14px;
+              font-weight: 600;
+              padding: 0px 0px 5px 0px;
+            }
+
+            span {
+              font-size: 14px;
+            }
+
+            h1 {
+              font-size: 14px;
+              padding: 10px 0px 0px 0px;
+              color: #808080;
+
+              .phone-icon {
+                font-size: 14px;
+                margin-right: 8px;
+              }
+            }
+          }
+
+          .radio-button {
+            width: 10%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .large-radio-button {
+              width: 15px;
+              height: 15px;
+              accent-color: var(--sec-color);
+              cursor: pointer;
+            }
+          }
+        }
+
+        .address-error {
+          border: 1.5px solid red;
+        }
+      }
+
+      .date-and-time-slot {
+        width: 100%;
+        background-color: #f2f4f6;
+        border-radius: 20px;
+        margin-top: 30px;
+        padding: 20px 40px;
+        border: 1px solid #edeef0;
+
+        @include responsive.md {
+          padding: 20px;
+        }
+
+        h3 {
+          font-size: 16px;
+          font-weight: 550;
+
+          @include responsive.md {
+            font-size: 14px;
+          }
+        }
+
+        .date-container {
+          width: 100%;
+          height: 90px;
+          margin-top: 20px;
+          display: flex;
+          gap: 20px;
+
+          @include responsive.md {
+            height: auto !important;
+            gap: 10px;
+            justify-content: center;
+          }
+
+          .date {
+            width: 130px;
+            height: 70px;
+            background-color: white;
+            border-radius: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 1px solid #edeef0;
+
+            @include responsive.md {
+              width: 140px;
+              height: 70px;
+              border-radius: 20px;
+            }
+
+            span {
+              font-size: 10px;
+              color: #555;
+              transition: color 0.3s ease;
+              text-transform: uppercase;
+              letter-spacing: 0.5;
+
+              @include responsive.md {
+                font-size: 10px;
+              }
+            }
+
+            p {
+              font-size: 16px;
+              font-weight: 600;
+              color: #000;
+              transition: color 0.3s ease;
+
+              @include responsive.md {
+                font-size: 12px;
+              }
+            }
+
+            &:hover {
+              transform: translateY(-3px);
+              box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            }
+
+            &.selected {
+              background-color: #0f4c5c;
+              border: 2px solid #0f4c5c;
+              transform: scale(1.05);
+
+              span,
+              p {
+                color: white;
+              }
+            }
+          }
+        }
+
+        .time-container {
+          width: 100%;
+          margin-top: 7px;
+          display: flex;
+          justify-content: start;
+          align-items: center;
+          gap: 20px;
+
+          .time-slot {
+            cursor: pointer;
+            padding: 10px 30px;
+            border-radius: 15px;
+
+            @media (min-width: 720px) and (max-width: 1280px) {
+              padding: 10px 20px;
+            }
+
+            @include responsive.md {
+              padding: 12px;
+            }
+          }
+
+          .time-selected {
+            background: #0f4c5c;
+            color: #fff;
+            // border-color: #000;
+          }
+
+          @include responsive.md {
+            gap: 13px;
+            justify-content: center;
+            margin-top: 15px;
+          }
+
+          p {
+            font-size: 12px;
+            padding: 10px 20px;
+            background-color: white;
+            color: #000;
+            transition: color 0.3s ease;
+            border-radius: 10px;
+            border: 1px solid #e6e8e9;
+
+            @include responsive.md {
+              font-size: 8px;
+              padding: 10px;
+            }
+          }
+        }
+      }
+
+      .payment-container {
+        width: 100%;
+        background-color: #f2f4f6;
+
+        border: 1px solid #edeef0;
+        border-radius: 20px;
+        margin-top: 30px;
+        padding: 20px 40px;
+
+        @include responsive.md {
+          padding: 20px;
+        }
+
+        p {
+          font-weight: 550;
+
+          @include responsive.md {
+            font-size: 14px;
+          }
+        }
+
+         button {
+          width: 80%;
+          height: 60px;
+          background-color: #0095ac;
+          margin-top: 20px;
+          color: white;
+          font-weight: 600;
+          border-radius: 20px;
+          font-size: 20px;
+
+          @include responsive.md {
+            font-size: 18px;
+            height: 50px;
+          }
+
+          .lock-icon {
+            margin-right: 8px;
+          }
+
+          .loader {
+            width: 22px;
+            height: 22px;
+            border: 3px solid white;
+            border-top: 3px solid transparent;
+            border-radius: 50%;
+            display: inline-block;
+            animation: spin 0.8s linear infinite;
+          }
+
+          @keyframes spin {
+            100% {
+              transform: rotate(360deg);
+            }
+          }
+        }
+
+
+
+        .inner-payment-container {
+          width: 100%;
+          display: flex;
+          justify-content: start;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 15px;
+          margin-top: 10px;
+
+          @include responsive.md {
+            gap: 10px;
+            justify-content: center;
+          }
+
+          .payment-box {
+            width: 170px;
+            height: 100px;
+            background-color: white;
+            margin-top: 5px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+            border-radius: 20px;
+
+            @include responsive.md {
+              height: 90px;
+              width: 95px;
+              justify-content: center;
+              align-items: center;
+            }
+
+            p {
+              font-size: 12px;
+              font-weight: 600;
+              text-transform: uppercase;
+
+              @include responsive.md {
+                font-size: 10px;
+              }
+            }
+
+            .location-icon {
+              font-size: 20px;
+            }
+          }
+        }
+
+        .enter-account-detail {
+          width: 100%;
+          height: 40px;
+          background-color: white;
+          border-radius: 10px;
+          margin-top: 30px;
+          display: flex;
+          justify-content: start;
+          align-items: center;
+          padding: 10px;
+
+          @include responsive.md {
+            margin-top: 20px;
+          }
+
+          p {
+            font-size: 12px;
+
+            .location-icon {
+              font-size: 12px;
+              margin-right: 8px;
+            }
+          }
+        }
+      }
+    }
+
+    .customer-order-navbar {
+      width: 35%;
+      border-radius: 20px;
+      background-color: white;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: start;
+      align-items: center;
+      padding-bottom: 30px;
+
+      @media (min-width: 720px) and (max-width: 1280px) {
+        width: 100% !important;
+        margin-top: 40px !important;
+      }
+
+      @include responsive.md {
+        width: 100% !important;
+        margin-top: 30px;
+      }
+
+      .customr-navbar-header {
+        width: 100%;
+        background-color: #0f4c5c;
+        border-radius: 20px 20px 0px 0px;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+
+        span {
+          font-size: 12px;
+          text-transform: uppercase;
+          color: rgb(195, 195, 195);
+          letter-spacing: 1;
+        }
+
+        .disclaimer-container {
+          p {
+            font-size: 22px;
+            margin-top: 10px;
+            font-weight: 600;
+            color: white;
+            // text-align: center;
+          }
+        }
+
+        .header-price {
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+          align-items: end;
+
+          h2 {
+            font-size: 30px;
+            font-weight: 800;
+            color: white;
+          }
+
+          p {
+            background-color: #0095ac;
+            font-size: 10px;
+            color: white;
+            font-weight: 600;
+            margin: 0;
+            padding: 5px 15px;
+            border-radius: 20px;
+            text-transform: uppercase;
+          }
+        }
+      }
+
+      .product-detail-container {
+        width: 90%;
+        background-color: rgb(237, 237, 237);
+        margin-top: 30px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        padding: 20px 20px;
+        gap: 20px;
+
+        .product-image-container {
+          width: 80px;
+          height: 80px;
+          background-color: white;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 10px;
+        }
+
+        .details {
+          width: 73%;
+          height: 100%;
+          gap: 10px 20px;
+
+          h1 {
+            font-size: 18px;
+            font-weight: 600;
+          }
+
+          p {
+            font-size: 13px;
+            color: #555;
+          }
+
+          span {
+            font-size: 12px;
+            color: white;
+            font-weight: 600;
+            padding: 5px 10px;
+            background-color: #0f4c5c;
+            margin-top: 10px;
+            border-radius: 10px;
+          }
+        }
+      }
+
+      .price-detail-container {
+        width: 90%;
+        padding: 10px 0px;
+        margin-top: 30px;
+        border-bottom: 2px dashed #b7b7b7;
+
+        .best-value {
+          display: flex;
+          justify-content: space-between;
+          margin-bottom: 10px;
+          font-weight: 600;
+        }
+      }
+
+      .total-payout-container {
+        width: 90%;
+        height: 50px;
+        display: flex;
+        margin-top: 20px;
+        justify-content: space-between;
+
+        p {
+          font-size: 20px;
+          font-weight: 600;
+        }
+      }
+
+      .details-buttons-container {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+
+        button {
+          width: 48%;
+          height: 45px;
+          background-color: #0095ac;
+          color: white;
+          font-weight: 600;
+          border-radius: 10px;
+
+          @include responsive.md {
+            height: 40px;
+            font-size: 15px;
+          }
+        }
+      }
+
+      .terms-and-condition {
+        width: 90%;
+        margin-top: 20px;
+        display: flex;
+        gap: 10px;
+
+        p {
+          font-size: 14px;
+        }
+      }
+
+      .error-text {
+        font-size: 14px;
+        color: red;
+      }
+
+      .confirm-button-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        .issues-disclaimer {
+          width: 90%;
+          margin-top: 20px;
+
+          .multipal-issue-container {
+            width: 100%;
+            display: flex;
+            align-items: center;
+
+            .alert-container {
+              width: 20%;
+              height: 100%;
+              display: flex;
+              justify-content: center;
+              align-items: start;
+
+              .icon {
+                font-size: 40px;
+                padding: 20px;
+                background-color: #fef0ee;
+                color: red;
+                border-radius: 100%;
+              }
+            }
+
+            .alert-text-container {
+              width: 70%;
+              height: 100%;
+              padding-left: 20px;
+
+              h3 {
+                font-size: 18px;
+                font-weight: 600;
+              }
+
+              p {
+                font-size: 14px;
+                margin-top: 5px;
+                color: #64707c;
+              }
+            }
+          }
+
+          .alert-defects {
+            width: 100%;
+            // height: 120px;
+            background-color: #fdf9f8;
+            margin-top: 30px;
+            border: 1px solid #f9dedb;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            .issue-text {
+              width: 90%;
+              height: 40px;
+              border-bottom: 1px solid #ebe3e3;
+              display: flex;
+              justify-content: start;
+              align-items: center;
+
+              // background-color: red;
+              span {
+                font-size: 13px;
+
+                .icon {
+                  font-size: 14px;
+                  color: red;
+                  margin-right: 10px;
+                }
+              }
+
+              &:last-child {
+                border: none;
+              }
+            }
+          }
+
+          .issue-support-container {
+            width: 100%;
+            // height: 100px;
+            background-color: #f5fafc;
+            margin-top: 30px;
+            border-radius: 20px;
+            border: 1px solid #c6e2e5;
+            display: flex;
+            padding: 10px;
+            justify-content: center;
+            align-items: center;
+
+            .need-help-icon-container {
+              width: 20%;
+              height: 100%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+
+              .icon {
+                background-color: #deeef0;
+                font-size: 25px;
+                padding: 20px;
+                border-radius: 100%;
+              }
+            }
+
+            .need-help-text {
+              width: 80%;
+              height: 100%;
+              padding: 10px;
+
+              // background-color: rgb(0, 94, 255);
+              h3 {
+                font-size: 15px;
+              }
+
+              p {
+                font-size: 10px;
+                margin-top: 3px;
+              }
+
+              h4 {
+                width: 100px;
+                height: 30px;
+                background-color: #014b5a;
+                font-size: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: 10px;
+                color: white;
+                cursor: pointer;
+                border-radius: 10px;
+              }
+            }
+          }
+
+          .secure-and-safe {
+            width: 100%;
+            height: 60px;
+            border-top: 1px solid #e7e8eb;
+            margin-top: 30px;
+            display: flex;
+
+            .icon-container {
+              // width: 20%;
+              height: 100%;
+              // background-color: red;
+              display: flex;
+              justify-content: start;
+              align-items: center;
+              padding-left: 20px;
+
+              .icon {
+                font-size: 25px;
+                color: #152536;
+              }
+            }
+
+            .secure-and-safe-text {
+              //  width: 80%;
+              height: 100%;
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              align-items: start;
+              padding-left: 20px;
+
+              // background-color: rgb(203, 142, 142);
+              h2 {
+                font-size: 15px;
+                font-weight: 600;
+                color: #152536;
+              }
+
+              p {
+                font-size: 10px;
+                color: #68707e;
+              }
+            }
+          }
+        }
+
+        button {
+          width: 80%;
+          height: 60px;
+          background-color: #0095ac;
+          margin-top: 20px;
+          color: white;
+          font-weight: 600;
+          border-radius: 20px;
+          font-size: 20px;
+
+          @include responsive.md {
+            font-size: 18px;
+            height: 50px;
+          }
+
+          &:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+          }
+
+          .lock-icon {
+            margin-right: 8px;
+          }
+
+          .loader {
+            width: 22px;
+            height: 22px;
+            border: 3px solid white;
+            border-top: 3px solid transparent;
+            border-radius: 50%;
+            display: inline-block;
+            animation: spin 0.8s linear infinite;
+          }
+
+          @keyframes spin {
+            100% {
+              transform: rotate(360deg);
+            }
+          }
+        }
+      }
+    }
+  }
+}

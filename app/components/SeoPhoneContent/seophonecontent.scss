@@ -1,0 +1,119 @@
+@use "../../styles/responsive.scss";
+.seo-phone-content-container {
+  width: 100%;
+  height: auto;
+  padding: 30px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  @include responsive.md {
+    padding: 10px 0px;
+  }
+
+  .inner-seo-phone-content-container {
+    width: 70%;
+    height: 100%;
+     @media (min-width: 720px) and (max-width: 1280px) {
+      width: 80% !important;
+     }
+    @include responsive.md {
+      width: 90% !important;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: bold;
+      color: #707070;
+      margin-top: 18px;
+      @include responsive.md {
+        font-size: 19px;
+      }
+    }
+    p {
+      margin-top: 10px;
+      color: #707070;
+              font-size: 13px;
+
+      @include responsive.md {
+        font-size: 13px;
+      }
+      .repair-seo-link {
+        color: rgba(0, 0, 255, 0.683);
+        font-weight: 600;
+      }
+    }
+    ol {
+      counter-reset: item;
+      padding-left: 0;
+      list-style: none;
+      color: #7f7f7f;
+      span{
+        font-size: 13px;
+      }
+       @include responsive.md {
+            font-size: 13px !important;
+          }
+
+      li {
+        counter-increment: item;
+        margin-top: 5px;
+        padding-left: 25px;
+        position: relative;
+        font-size: 13px;
+        font-weight: 600;
+        color: #707070;
+
+        @include responsive.md {
+          margin-top: 3px;
+          font-size: 13px;
+        }
+
+        &::before {
+          content: counter(item) ".";
+          position: absolute;
+          left: 0;
+          top: -2;
+          font-weight: 700;
+          color: #707070;
+          font-size: 13px;
+          @include responsive.md {
+            font-size: 15px;
+          }
+        }
+
+        span {
+          display: block;
+          margin-top: 10px;
+          font-size: 13px;
+          font-weight: 400;
+          line-height: 1.5;
+          color: #707070;
+         
+        }
+      }
+    }
+    ul {
+      list-style: disc;
+      padding: 0;
+      margin: 0;
+      color: #707070;
+       @include responsive.md{
+          font-size: 13px
+        }
+         span{
+          font-size: 13px !important;
+        }
+
+      li {
+        padding: 3px;
+        margin-left: 17px;
+        font-size: 13px;
+        font-weight: bold;
+         @include responsive.md{
+          font-size: 13px
+        }
+       
+      }
+    }
+  }
+}

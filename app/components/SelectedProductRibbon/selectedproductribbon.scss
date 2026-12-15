@@ -1,0 +1,112 @@
+@use "../../styles/responsive.scss";
+.strip-container {
+    width: 100%;
+    // height: 200px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    @include responsive.md {
+      height: auto !important;
+    }
+    .inner-strip-container{
+        width: 80%;
+        height: 100%;
+        // background-color: red;
+        @include responsive.md{
+            width: 90% !important;
+        }
+    
+    .ribbon-title-container {
+      width: 100%;
+      height: 80px;
+      display: flex;
+      justify-content: start;
+      align-items: end;
+    //   border-bottom: 1px solid black;
+      @include responsive.md{
+        height: auto !important;
+      }
+      h1 {
+        font-size: 30px;
+        font-weight: 600;
+        @include responsive.md{
+          font-size: 20px;
+          // text-align: center;
+        }
+      }
+    }
+    .features-container {
+      width: 100%;
+      border-bottom: 1px solid black;
+      display: flex;
+      @include responsive.md {
+        // flex-direction: column;
+        padding-bottom: 10px;
+      }
+      .features {
+        width: 180px;
+        height: 60px;
+        display: flex;
+        justify-content: start;
+        position: relative !important;
+        gap: 6px;
+        align-items: center;
+        @include responsive.md {
+          height: 33px !important;
+        }
+
+        span {
+          font-size: 17px;
+          font-weight: 600;
+          color: var(--primary-color-gr);
+          @include responsive.md {
+            font-size: 13px;
+          }
+        }
+      }
+    }
+    .page-steps {
+      width: 100%;
+      height: 50px;
+      display: flex;
+      gap: 20px;
+      border-bottom: 1px solid #c5c5c5;
+      overflow-x: auto; 
+      white-space: nowrap; 
+      scrollbar-width: thin;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      @include responsive.md{
+        height: 40px;
+        overflow-x: auto; 
+        white-space: nowrap; 
+        scrollbar-width: thin;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+
+      }
+     
+      .steps {
+        width: auto;
+        height: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 6px;
+        opacity: 0.4; 
+
+
+        h2 {
+          font-size: 17px;
+          font-weight: 600;
+          @include responsive.md{
+            font-size: 14px;
+          }          }
+      }
+    }
+    .steps:last-child {
+      opacity: 100%; 
+    }
+  }
+}

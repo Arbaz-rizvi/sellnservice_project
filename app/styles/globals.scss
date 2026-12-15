@@ -1,0 +1,78 @@
+@use "../styles/responsive.scss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-size: 0.8em;
+  --primary-color: #ebb044;
+  --secondary-color: #000000;
+  --primary-color-gr: #394b38;
+  // --primary-color-gr: #00674f;
+  --sec-color: #0095AC;
+  --bg1: #f5f8f7;
+  --blue: #3498db;
+  --green: #2ecc71;
+  --purple: #9b59b6;
+  --gold: #f1c40f;
+  --red: #e74c3c;
+  --orange: #e67e22;
+  --shadow1: 0 2px 4px #00000026, 0 3px 6px #0000001f;
+  --shadow2: 0 2px 6px #00000044, 0 4px 7px #00000022;
+}
+
+.full-page-container {
+  width: 100% !important;
+  padding-top: 0;
+  margin: 0;
+  // background: linear-gradient(180deg, #f4f4f4ad 0%, #f8fafc 100%);
+  overflow: hidden;
+  min-height: calc(100vh - 106px);
+
+  @include responsive.md {
+    padding-top: 0;
+  }
+
+  @media (max-width: 480px) {
+    padding-top: 0;
+  }
+}
+
+.heading {
+  margin-top: 50px;
+  position: relative;
+  padding: 0;
+  color: black;
+  line-height: 1;
+  letter-spacing: 0.3px;
+  font-size: 34px;
+  font-weight: 300;
+  text-align: center;
+  text-transform: none;
+  margin-bottom: 50px;
+
+  @include responsive.md {
+    font-size: 27px !important;
+    margin-top: 40px !important;
+    margin-bottom: 25px !important;
+  }
+
+  // &:before {
+  //   content: "";
+  //   width: 60px;
+  //   height: 3px;
+  //   background: #ebb044;
+  //   position: absolute;
+  //   left: 0px;
+  //   bottom: -10px;
+  //   right: 0;
+  //   margin: 0 auto;
+  // }
+
+  span {
+    font-weight: 350;
+    padding-bottom: 5px;
+    color: #394b38;
+  }
+}
